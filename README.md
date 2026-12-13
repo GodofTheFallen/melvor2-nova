@@ -44,7 +44,7 @@ same `Nova` folder.
   (Light: one thread; Full: one per 4 cores, at most 3; Max: all your cores but 2), and planning has **Quick / Balanced / Thorough**, with a time limit on the
   longest plans.
 - **Memory:** everything Nova keeps in memory has a size limit, so a long session doesn't keep adding to it.
-- **Disk:** about 30 MB in `modsNova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
+- **Disk:** about 30 MB in `mods\Nova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
   file it writes has a limit: the newest 50 plans, 10 update reports, 20 share pictures. Plans you save are yours and never deleted.
 - **Log:** events and failures only, and a repeated line at most every 10 minutes.
 - **Offline progress:** Nova's turns while the game catches up are a quick check once a game second (Nova Planner: none at all).
@@ -165,7 +165,7 @@ the background after loading. It's improving release by release.
 2. Unzip **Nova** or **Nova Planner** into the game's `mods` folder, so you have `Melvor Idle 2\mods\Nova\Nova.dll` with the `fonts`
    folder beside it.
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
-4. Open Nova from its button at the top right, or press **Ctrl+E** (change the key in the Mod Loader's Mods menu, F1).
+4. Open Nova from its button at the top right, or press **Ctrl+E** (change it in Nova's Settings → Keys, or the Mod Loader's Mods menu, F1).
 
 **Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over.
 **Uninstalling:** delete `mods\Nova`.
