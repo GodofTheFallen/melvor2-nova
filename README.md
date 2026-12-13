@@ -1,7 +1,7 @@
 # Nova: Planner, Tracker & Compendium for Melvor Idle 2
 
-> ⚠️ **Alpha release: expect bugs.** Nova is new and changing fast. Things will break, estimates will sometimes be off, and settings or
-> saved plans may reset between versions. **Use it at your own risk** (see [Disclaimer](#disclaimer)), and please
+> ⚠️ **Beta release.** Nova's features are in place and it has been tested on long hands-off runs, but expect some bugs: estimates
+> will sometimes be off, and settings or saved plans may still reset between versions. **Use it at your own risk** (see [Disclaimer](#disclaimer)), and please
 > [report what you find](#reporting-a-problem).
 
 **Pick a goal. Nova works out the rest, from your own game.**
@@ -127,7 +127,7 @@ Every fight you can reach is simulated on a copy of your character to find where
 loadout for an enemy. Combat level goals plan the gear tiers a player works up through (melee metals, bows and arrows, staves, wands
 and runes) and wear each where that style trains fastest. **Fights** tries any piece on a fight at a glance, **Simulation** runs one
 fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
-spells, armour and jewellery. Still **the roughest part of the alpha**: estimates can be off, and simulations take a few minutes in
+spells, armour and jewellery. Still **the roughest part of Nova**: estimates can be off, and simulations take a few minutes in
 the background after loading. It's improving release by release.
 
 ![Combat](images/13-combat-fights.png)
@@ -140,12 +140,13 @@ the background after loading. It's improving release by release.
 - **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
 - **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
 - **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
-  for each kind of item, everything in order, previewed first.
+  for each kind of item, everything in order, previewed first. Beside the list: **Map** (your bank as tiles sized by worth), **Flow**
+  (what came in and where it went), **Worth over time** with your plans marked, and **Plan needs**.
 - **Notifications** (Settings): popups in a screen corner you pick, watches on items and skill levels ("tell me at 1,000 Oak Logs"),
   one summary of what came in while you were away, a desktop widget that opens up, and phone notifications through ntfy (off unless
   you turn them on).
 - **Settings** (the gear): eight themes including two light ones, or your own from any of them, offline progress, No Spoilers,
-  fight simulation, compact mode (only Nova's mark on the game screen), and notifications.
+  fight simulation, compact mode (only Nova's mark on the game screen), notifications, and **Keys** (change any of Nova's keys).
 - **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 
@@ -172,11 +173,12 @@ the background after loading. It's improving release by release.
 **"An Application Control policy has blocked this file"**: Windows Smart App Control blocks mod DLLs that aren't signed yet. Turn it
 off under Windows Security → App & browser control → Smart App Control, or wait for a signed release.
 
-## Known issues (alpha)
+## Known issues (beta)
 - **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can turn them down or off on
   the Combat page (plans then won't fight).
 - **Long plans** (weeks of game time, many upgrades) can take a while to plan.
 - Chance-based goals (pets, rare drops) are planned on the odds; luck can make them much faster or slower.
+- Mastery Guild ranks that need Slayer-task or chance tasks say how many points short a plan falls.
 - The game itself is in alpha: after a game update Nova rebuilds what it knows on first start, and says if something it relies on changed.
 
 ## FAQ
@@ -211,12 +213,12 @@ names. Ideas are welcome too.
 ## Made with AI
 Nova is made with AI assistance. Most of its code, and these pages, are written with Anthropic's Claude, an AI coding assistant,
 under the author's direction: the author decides what Nova does, tests it in the game and reviews each release. AI-written code can
-have mistakes like any other, which is one more reason this is an alpha: please report what you find.
+have mistakes like any other: please report what you find.
 
 ## Disclaimer
 Nova is an **unofficial** mod. It isn't made by, endorsed by or affiliated with Games by Malcs or the makers of Melvor Idle 2.
 
-Nova is in **alpha** and is provided **as is, without warranty of any kind**. **You use it at your own risk.** The author isn't
+Nova is in **beta** and is provided **as is, without warranty of any kind**. **You use it at your own risk.** The author isn't
 responsible for anything that happens to your character, your save, your game or your computer from using it, including lost progress,
 items, gold or time. **Back up your save** before trying a new version.
 

@@ -3,6 +3,109 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.1.0 · 2026-12-13 · Beta: Your Own Keys, Bank Views and Steadier Plans
+### New
+- **Nova is in beta.** For this release, a hands-off overnight run with offline time and restarts, and plans and runs on a modest
+  PC setup, were tested on a real account. From here new features wait while your reports get fixed.
+- **Change Nova's keys.** Settings → Keys is redone: each key with what it does, drawn as keycaps. Click one and press the new key
+  (Esc cancels, Backspace turns it off, ↺ puts it back). Open Nova, Search, Plan What's Under the Mouse, the Desktop Widget and
+  the Quick Calculator can all be changed, and Nova won't let two of them share a key.
+- **A check of how Nova works for you, before your first plan.** The first time you press Plan It, Nova shows the settings that
+  decide how hard it works your PC (fight simulation speed, what happens when memory runs low, gear tests) and how plans are made
+  (optimise for, effort, risk, Astrology nodes), with what each does on this PC. Change any, then Plan It With These. It shows
+  once; Settings › General › Plan Setup opens it again.
+- **Your own goal order.** With several goals, drag one by its ≡ to put it earlier or later. The goal list's Order switches to
+  Mine: Nova plans the goals top to bottom as you listed them (still sharing what one makes with the next), and the plan says what
+  its fastest order would have saved. Fastest goes back to Nova trying every order.
+- **Bank views: Map, Flow, Worth over time, Plan needs.** Beside the bank's list. **Map** draws what's shown as tiles, each
+  stack as big as what it sells for (or, with Count, as how many you have), grouped by tab, by the skill that makes it, by kind,
+  or by plan use (what your plan uses, what nothing uses, what's locked). Hover, click and right-click work as on the list.
+  **Flow** shows what came into the bank over the last 10 minutes, hour or day and where it went: bands from skills, fight drops
+  and sales into the bank, and out to the skills that used it, food eaten and sales. A crop harvested while you fish counts as
+  Farming. Hover a band for its items. **Worth over time** charts your bank's worth (items and gold) over a day, a week, a month
+  or all time, with the plans you started and finished marked. Nova records it every 10 minutes while it runs. **Plan needs**
+  lists what your running plan still uses from the bank: what you have of each, and which step makes or buys the rest.
+### Improved
+- **The Plan sidebar has the new look.** The plan's ring beside the goal, time left, when it's done and the step in one strip,
+  where the time goes with your pace so far (on pace, ahead or behind), the step now with its progress against the plan, and the
+  skill you're working on faded into the corner. When the plan waits for your Astrology node picks, the sidebar asks for them,
+  with Choose Nodes and Pick For Me. Detours say how much time they save.
+- **The desktop widget matches Home:** the same card colour and light, with the skill you're working on faded in on the right.
+- **Organize Bank and Tabs puts each tab in a sensible order:** the way the skill lists things (ores, then gems; bars, then the
+  arrowtips and javelin heads made from them; logs, then what trees drop), not by gold value. Seeds go to Farming & Herbs, and
+  bones sit together in Drops & Treasure.
+- **The bank's layout lock and Share or Import a Layout are at the top of the right column.** The lock is a pill you click; when
+  locked it says what it stops (changes by hand) and what still happens (new items still go to their tab and get sorted in).
+- **Auto-sort shows on the Organize button:** a slowly turning arrow while the game sorts new items into place. Organize's choices
+  now say what each does, and organizing works with the layout locked (Nova locks it again after).
+- **Mastery Guild fight tasks count the fights an upgrade gives.** A task measured in simulated fights (evade attacks, big single
+  hits, wards, effects) now counts every fight that advances it, including the fights a gear upgrade makes possible. A task only
+  an upgrade's fights advance is now plannable, so a blocked rank can be planned through getting that upgrade.
+- **Farming compost per plot type, beside the crop.** Automation › Farming › Your crops now has a Compost column next to Crop, for
+  each plot type and each single plot: No compost, Most I have, or a compost. Each list holds only the composts that boost that
+  plot type; hover one for its bonus. Your old compost setting is where every type starts. Water crops and the compost stock moved
+  into the same section.
+- **Light simulation is quiet for plans too.** On Light, making a plan also uses one thread (it used up to half your CPU's
+  threads), so a laptop's fans stay down. Plans take a little longer to make; Full and Max are unchanged.
+- **A fight's food from your bank is one line.** The foods a fight eats from your bank show as one row inside the fight's step
+  group ("9 Cheeseburger, 35 Cherry Pie, 282 Sea Bream … heals 172,324 HP") instead of a group each.
+- **Autopilot keeps working while your plan waits for your Astrology node picks.** With "Fill your plan's waits" on, a plan paused
+  to ask which nodes to unlock no longer leaves your character idle until you answer: Autopilot runs the first entry on its list
+  that fits, and the plan carries on once you confirm. Something you start yourself is left alone.
+- **A fifth simulation speed.** Fight simulation now has Off, Light, Standard, Full and Max. Standard is what Full used to be (a
+  few threads, where Nova starts; if you had Full picked, you are on Standard now). The new Full uses half your PC's threads, a
+  middle step between Standard and Max for PCs with many cores.
+- **Your plan doesn't keep swapping its picks.** When new fight results or a level-up re-plan a running plan, Nova now keeps the
+  upgrades it already picked unless a change saves a clear margin (2% of the time left). Small re-pricings used to swap an upgrade
+  in and out several times in an hour.
+- **Re-plans keep to the Astrology nodes you chose.** With Astrology Nodes on Ask Me, a re-plan Nova makes by itself no longer
+  adds nodes you haven't picked (a plan used to stop at them hours later and wait for you). Home tells you when it left a faster
+  node out, and Re-plan & Choose plans it in and lets you pick its nodes right away.
+### Fixed
+- The bank's Lock Layout button now unlocks again, and its words change with it.
+- Right-clicking another item while the bank's menu is open moves the menu there on the first click.
+- **A step that runs out of something a background step is still making now waits for it** (issue #19). Sushi Rice running out of
+  the Grain Mill's grain partway used to re-plan, and the new plan could drop the sushi it was for. Now the step waits for the
+  next grain and carries on, as the plan's timing already assumed. Autopilot fills the wait with training from your list when
+  "fill waits" is on.
+- **A purchase that needs a level a growing crop will bring now waits for the harvest.** Greener Fields I (Farming 33) right after
+  a crop that gives that level used to fail, re-plan four times and pause.
+- **Plans with a Grain Mill step keep going through offline time.** Nova runs the mill in its offline turns like Farming, but the
+  Plan page and Autopilot still said such plans stop there, so Autopilot skipped them.
+- **Bonus food you already have counts while it lasts.** After a re-plan, leftover sushi was priced as if its Stealth didn't
+  apply. Now Nova can plan "while your N last": the bonus for the share of the step that stock covers, the plain rate after that.
+- **Studying a constellation for a node now studies.** A plan that needed more knowledge before unlocking an Astrology node
+  skipped the study step as already done, so the unlock failed and the plan paused after four re-plans.
+- **Gold goals no longer re-plan in a loop** (issue #21). A plan for gold read the gold you already had as 0, so its gold steps
+  counted as done at once, the run said "step 5 of 4", and Autopilot planned the same thing again every few seconds. Gold and
+  other currencies now count from what you hold when the plan starts.
+- **A chest key you have equipped counts as yours** (issue #23). With the Thug Chest Key on your Thieving toolbelt, a plan for the
+  Locked Thug Chest set out to make the key again from Thug Chief halves. Single items on a toolbelt that nothing uses up now
+  count as owned, as stacks already did.
+- **No needless re-plan after you restart the game.** A step that was mostly done when you closed the game looked quick when it
+  finished after you came back, so Nova re-planned the rest for no reason.
+- **A debuff from an enemy no longer counts as a change of gear.** Being Ensnared mid-fight made Nova think your gear had changed,
+  re-check every fight and re-plan, sometimes several times in a few minutes, swapping detours in and out. Effects on you from a
+  fight are now left out.
+- **Bait works with trapless hunting.** Once you can hunt an animal without a trap, plans couldn't use bait on it. Now a bait step
+  sets the trap and bait (turning trapless off) and counts the trap as an input.
+- **Quests that need another combat style plan again after a level-up brings stronger weapons into reach.** At Ranged 15, Nova
+  tried only the strongest Ranged weapon a few levels away (an Iron 2H Crossbow), found no bolts you could use yet, and dropped
+  Ranged altogether, so Pointy Preparation's Archery Targets read "no safe fight". Now it picks a weapon you can wear now with
+  ammo you can get (an Oak Bow with Copper Arrows).
+- **The fight check counts enemies, not their variants.** "Fight check done: 111 enemies are safe" counted each stance and gear
+  variant of an enemy; it now says 21, as Home does.
+- **Watch on an item opens Settings on the Notifications tab with that tab lit;** the tab pills stayed on General.
+- **A Mastery Guild rank plan with a free pick-up after it ends with the rank.** When Nova moved an upgrade that saves nothing to
+  after the goal, the plan's end lost the rank, so a goal after it in the same plan would have worked for the rank again.
+### Known issues
+- **Chance goals** (pets, rare drops) are planned by what you'd expect to get, so a real run can take longer or shorter.
+- **Mastery Guild ranks** that need Slayer-task or chance tasks say how many points short a plan falls.
+- **Combat gear is simulated a few tiers ahead,** so a long climb or a Slayer-coin grind is priced on the last tier; re-plans find
+  more as you level.
+- **Combat Utility items** are used only in slots you've unlocked.
+- **A sale made while getting an upgrade and made again after it isn't repaired** (a few minutes in long plans).
+
 ## 0.0.12 · 2026-12-11 · Notifications, Watches and More Guild Tasks
 ### New
 - **Notifications, rebuilt (Settings → Notifications).** News that comes together arrives together ("3 things just now"), and the
