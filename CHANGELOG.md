@@ -3,6 +3,31 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.1.1 · 2026-12-14 · Your Saved Gold Stays Put
+### Fixed
+- **"Spend only gold Nova earns" now holds after a re-plan.** It kept your gold only in the plan a run started with; a re-plan
+  (turning the setting on mid-run, a new upgrade, a fight check) could spend it on an upgrade. Every re-plan now keeps the gold
+  you had when the run started. Account Rules' gold checkboxes also save the moment you tick them, as on Automation › Gold.
+  The window before your first plan now has the gold rules too: whether plans may spend the gold in your bank, and whether they
+  may sell spare gear.
+- **Guild "Skip steps" and "Preserve" tasks use the Sacrificial Anvil** like the Create Recipe tasks do. The game counts
+  skipped steps and kept ingredients on Anvil crafts too, so you get gold and a little more XP instead of a bank full of
+  Stone Platebodies.
+
+### Improved
+- **Search finds items by their bonuses.** Type lifesteal, "chance to bleed" or "ignore burn" in the Compendium, Ctrl+S or the
+  Items list for every item that gives it, with the bonus shown on its row. Weapons are found by their special attacks too: a
+  weapon's page now says what its special can leave on the enemy ("15% chance to apply Bleed").
+- **Skills has three tabs: Overview, Actions and Loadout.** The overview sums up your loadout (now, with your picks, with
+  upgrades). The Loadout lists each slot in a row (click one for its items) and the shop, Astrology and Mastery Guild upgrades
+  you don't have yet, measured on your rates: Include one to see the loadout with it. Hover Now for what it already counts.
+- **Nova opens on the page you left**, after a restart too: the bottom bar button and the key take you back to where you were.
+- **Compendium › Time Savers.** Every lasting upgrade you don't have yet (shop, Astrology, Mastery Guild, gear) with the training
+  time it saves, what it takes to get, and the net. Pick a skill on the side for its own numbers, count to 99, the next ten levels or
+  100 hours of training, and hover a row for how it's worked out. Plan adds it to your plan.
+- **A game update no longer pauses Nova.** When the game changes something this Nova wasn't built for, Home and Automation show a
+  warning (red when a newer Nova is needed) and Nova keeps going. Got It puts the warning away; Pause All still stops everything.
+
 ## 0.1.0 · 2026-12-13 · Beta: Your Own Keys, Bank Views and Steadier Plans
 ### New
 - **Nova is in beta.** For this release, a hands-off overnight run with offline time and restarts, and plans and runs on a modest
