@@ -15,6 +15,12 @@ with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it;
   Stone Platebodies.
 
 ### Improved
+- **Plans work on your Mastery Guild tasks along the way.** Under Account Progress (Plan page › How Nova Plans › Guild Tasks: Along
+  The Way, on by default), training may pick a slightly slower recipe whose actions also count for your open guild tasks, and its
+  ingredients' tasks too. The step says which task. Only If Not Slower keeps to the fastest recipe.
+- **Guild tasks on the Bank and Gold pages.** The bank has a "Used by Guild Tasks" view: what your open tasks use up, wear or need
+  as an ingredient (hover for the tasks and their progress), and selling one from Nova asks first. Gold methods that work on a task
+  have a Guild Task badge; Auto takes one within 10% of the best, and Prefer Guild Tasks takes the best of them outright.
 - **Search finds items by their bonuses.** Type lifesteal, "chance to bleed" or "ignore burn" in the Compendium, Ctrl+S or the
   Items list for every item that gives it, with the bonus shown on its row. Weapons are found by their special attacks too: a
   weapon's page now says what its special can leave on the enemy ("15% chance to apply Bleed").
