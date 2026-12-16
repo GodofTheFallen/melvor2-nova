@@ -3,6 +3,62 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.2.0 · 2026-12-16 · Each Character Its Own Nova
+### New
+- **Each character has its own Nova settings.** Plan options, Pause All, Offline Progress, No Spoilers and the first-plan check are
+  kept per character, so turning something on for one never carries over to another, and a new save starts Nova fresh. Characters
+  you already used keep the settings you had. Your theme, keys, notifications and fight simulation speed stay the same everywhere.
+- **Planner Mode** (Settings › This Character): Nova only plans and tracks for this character, as the Nova Planner download does.
+  Run, Autopilot, the Automation helpers and offline turns are off for it, and Track Plan follows you as you play. Handy when you
+  play one character yourself and let Nova run another. Turning it on stops a running plan; off again, everything is as you left it.
+- **Pray with spare points** (Plan › How Nova Plans › Prayer). Off by default. When on, fights that don't need a prayer pray anyway
+  with the Prayer Points your plan doesn't need, for the Prayer XP. Nova picks the prayer that gives the most XP per point (one the
+  fight never pays for comes first), never makes points for it, and stops praying when only the plan's own points are left.
+
+### Improved
+- **Ready for game update 0.11.9.** Fights keep going through offline progress again (the game moved its fight music), and adding
+  a bank tab stops cleanly at the game's new limit of 50 tabs (older Nova versions show an error there on 0.11.9).
+- **Game updates keep your fight results.** After an update Nova used to throw away every simulated fight, so combat plans could
+  wait a long time for them all to be checked again. It now keeps the ones whose enemy, area and gear the update didn't change and
+  plans with them meanwhile; each is simulated again on the new version before Nova fights it.
+- **Ranching enclosures skip the tiers you don't need.** The game lets you build any tier on an empty land, or upgrade straight to any
+  higher tier, paying that tier's price alone. Nova now plans and buys enclosures that way instead of buying every tier on the way
+  (Cows & Sheep Pasture VII no longer buys Pastures I to VI first). The Ranching helper does the same, and Skills › Ranching ›
+  Enclosures has Plan It on every tier above yours.
+- **New page heads.** Every page has a title band with its tabs on it (Home, Plan, Compendium, Combat, Skills, Bank, Settings), so
+  you see at once where you are and what else the page holds.
+- **A shorter tour** that never stalls: only steps that are always there, tabs and helpers open as you go, and Settings has its own.
+- **Best Ways:** a way your bank already covers says Ready Now instead of an hourly rate, and Prayer's best way shows Points an hour.
+- **Quest items say so.** An item you can only get during a quest step says which quest and step under
+  its name, with Open Quest, and a recipe the game shows only during a quest says "Quest only". Quest steps in requirements are
+  numbered from 1, as on the Quests page (the game's own text counts from 0).
+
+### Fixed
+- **A running plan no longer turns much slower right after it puts on new gear.** The new gear meant new fights to simulate, and a
+  re-plan could come before they were in and pick a slow fight (one case went from 14 minutes to an hour). Nova now keeps the running
+  plan while those fights are simulated and looks again a couple of minutes later.
+- **A combat plan made right after you change gear or prayers waits for its fights.** It could read "No way to train Ranged yet"
+  before the fights for the new setup were checked; it now says fights are being simulated and re-plans when they're in.
+- **A fight that runs out of ammo, runes or its planned prayer now stops and re-plans.** The game doesn't stop the fight: it skips
+  your attacks (or turns the prayer off) while the enemy keeps hitting. Nova now stops it and plans the supplies first.
+- **A re-plan onto the fight you're already in now changes your gear.** When fight checks finished mid-fight and the plan picked
+  better gear for the same enemy, Nova kept fighting in the old gear. It now puts the new gear on without leaving the fight.
+- **A slow Slayer task no longer holds up another skill.** A Magic or Ranged plan on a master's tasks could start with a slow task
+  it couldn't reroll (and make thousands of runes for it); it now trains on other fights and says why.
+- **Time Savers no longer shows old numbers** after a level-up while it was working them out.
+- **Guild tasks read right after switching character** (the items a task wants were kept from the first character).
+- **Ammo and thrown weapons you wear count as supplies** on the Combat page: a fight said "none left" with a stack worn and none
+  in the bank.
+- **Ranching plans skip animals whose Slayer task you can't do yet:** a plan for Ranching 70 and up could pick the Wolf, then
+  block on "Complete 1 Wolf Slayer Task" when the only safe Wolf fights needed eating by hand. It trains another animal instead.
+- **Plan Library fits narrow windows:** a long plan name wraps or shortens (hover shows it whole) instead of pushing the page wider.
+
+### Known issues
+- **Game 0.11.9 needs Melvor Mod Loader 0.3.2.** With 0.3.1 the game closes right after it starts on 0.11.9, before any mod
+  loads. Update the loader first; Nova itself is ready for 0.11.9.
+- **Magic from very low levels** plans slowly: below about Magic 20, Nova tries magic gear only on the enemies the melee climb uses,
+  so it can pick a slow fight (Magic 3 → 28 can show days). Combat is still marked work in progress.
+
 ## 0.1.1 · 2026-12-14 · Your Saved Gold Stays Put
 ### Fixed
 - **"Spend only gold Nova earns" now holds after a re-plan.** It kept your gold only in the plan a run started with; a re-plan

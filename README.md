@@ -158,7 +158,7 @@ the background after loading. It's improving release by release.
 
 ## Requirements
 - Melvor Idle 2 (alpha) on Windows.
-- [Melvor Mod Loader](https://www.nexusmods.com/melvoridle2/mods/2) **0.3.0 or newer**.
+- [Melvor Mod Loader](https://www.nexusmods.com/melvoridle2/mods/2) **0.3.0 or newer**, and **0.3.2 or newer** on game 0.11.9 (0.3.1 closes the game at start there).
 
 ## Install
 1. Install Melvor Mod Loader.
