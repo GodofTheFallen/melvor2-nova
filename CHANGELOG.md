@@ -3,6 +3,12 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.2.2 · 2026-12-17 · Planning fix
+### Fixed
+- **"Planning failed" with a fishing bait or priority fish selected.** Plans that weighed fishing upgrades on the way (often
+  Herblore, Runecrafting guild ranks or anything needing gold) could fail with "a concurrent update was performed", "value cannot
+  be null" or "GoldPieces was not present". Plans now finish as they should.
+
 ## 0.2.1 · 2026-12-17 · Bank Items and Gold
 ### New
 - **Bank Items** (Plan › How Nova Plans): Use Freely, At Gold Value or Keep. Use Freely plans with what's in your bank as if it were
