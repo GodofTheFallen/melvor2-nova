@@ -3,6 +3,50 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.2.1 · 2026-12-17 · Bank Items and Gold
+### New
+- **Bank Items** (Plan › How Nova Plans): Use Freely, At Gold Value or Keep. Use Freely plans with what's in your bank as if it were
+  free; At Gold Value counts each item at what it sells for; Keep leaves your stock alone. Fastest plans start on Use Freely, Advance
+  plans on At Gold Value, and each remembers your pick. A plan that uses an hour or more of gold's worth of your items says so, with
+  the items on hover and a button to plan At Gold Value instead.
+- **Select several and plan them together.** Compendium › Items and Masteries › All Tasks have Select: tick rows, then Plan N adds
+  them all as goals, in the order you ticked them.
+- **Skills › Loadout: Suggest.** What I Own, Within Reach and Best Overall fill the loadout in one click, each with what it gains and
+  what's left to get; every piece says Owned or how long it takes to get. Reset puts it back to what you wear.
+
+### Improved
+- **Gold methods reworked.** Fishing counts bait and priority fish (with the Skilled Angler rank) for every area; methods that need a
+  rare item (Golden Fallen Star and the like) are only used when you pick them; every row on the Gold view is a real plan, with what it
+  costs an hour, its stages and XP, and what your bank can turn into gold right now.
+- **Plans use stock behind a recipe too** (ore in the bank counts for bars you'd smelt), and recipes behind an Astrology node or guild
+  rank you own can be trained on.
+- **A wait for a harvest isn't idle time any more.** When a step waits for bees, crops or animals, the plan works on one of its
+  next steps meanwhile and takes the harvest as soon as it's in. Buying something a harvest pays for waits for it the same way,
+  instead of stopping the plan.
+- **"Mine" goal order holds.** A later goal that is also an upgrade (a guild rank, a tool) is no longer done first as a detour.
+- **Re-plan on the plan that's going updates it.** Always and Never in the Upgrades list, then Re-plan, now change the running plan
+  directly (it used to make a separate plan you had to start, so the running one kept its old picks).
+- **Fight checks wait for your gear to settle.** After a gear change Nova waits 30 seconds (with a countdown and Check Now) before
+  checking fights, so trying a few pieces doesn't start a check for each.
+- **Gear you pick up on the way gets put on early.** An item a plan's other upgrades drop for you (Bandit Gloves while thieving
+  for a guild task) is now tried first, where it speeds up everything after it: a Thieving +10 Account Progress plan went from 2 days
+  to 1 day 11 hours with more lasting upgrades.
+- **Account Rules** has a new layout: styles as cards, skills in three columns with switches, gold and items at the bottom.
+- **Back to Running Plan.** Looking at another plan while one goes says so, with a button back; Home's Open Plan shows the run.
+
+### Fixed
+- **Never on a potion you own sticks.** It's listed twice (the normal one and "your N"), and Never only covered the one you clicked.
+- **Time Savers no longer lists a tool you already have** in your bank: it says In Your Bank, put it in its toolbelt slot.
+- **A plan waiting for Beeswax (or any harvest) to buy something** no longer stops with "re-planning failed".
+- **Fight results stay right after gear changes in a long session:** a fight check could be recorded for gear you weren't wearing.
+- **Plans come out the same on a busy PC:** how fast your computer was could change which upgrades a plan weighed.
+- **See Every Upgrade while a plan runs** no longer loses the running plan or cancels its re-plan (issue #25).
+- **Gold methods say what they need.** A method behind an Astrology node or guild rank (the Sacrificial Anvil needs Iridan Major 1)
+  now names it, Autopilot no longer picks one you can't use yet to make gold, and its row shows its own gold, not a side step's.
+- **Material sets** on an item's page list the pieces of the same tier (issue #26).
+- **Catalysts and other used-up toolbelt items** go on with as many as the plan uses (plus a few spare), not your whole bank
+  stack, so the rest is still there for anything else that needs it (Mealworms eat Spikemoss Leaf too).
+
 ## 0.2.0 · 2026-12-16 · Each Character Its Own Nova
 ### New
 - **Each character has its own Nova settings.** Plan options, Pause All, Offline Progress, No Spoilers and the first-plan check are
