@@ -203,6 +203,18 @@ does nothing offline.
 - Signed releases (no Smart App Control step).
 - Whatever you report: issues and ideas decide what comes next.
 
+## Translations
+Nova's own words can be translated by players ([issue #28](https://github.com/Xmitty/melvor2-nova/issues/28)). Item, skill and place
+names already come from the game in its language.
+- **Translate:** copy [lang/en.json](lang/en.json) (every line Nova shows) to your language's code, such as `zh-CN.json` or `de.json`,
+  and translate the right side of each line. [lang/README.md](lang/README.md) explains how, and how to try it in your game.
+- **Send it in:** open an issue with the file attached, or a pull request.
+- **Use one** (Nova 0.2.3 or newer): put the file in `mods\Nova\lang\` and pick it under Settings → Language. Nova follows the game's
+  language when there's a translation for it.
+
+Some of Nova's text is still English in every language for now (status lines, the log, plan steps). More of it becomes translatable
+version by version.
+
 ## Reporting a problem
 Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**),
 or use the Bugs tab on [Nexus](https://www.nexusmods.com/melvoridle2/mods/87).
