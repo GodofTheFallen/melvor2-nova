@@ -3,6 +3,47 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.2.3 · 2026-12-18 · Languages, Guild Tasks and Smoother Max
+### New
+- **Grow for / Stock for: Guild Tasks** on Automation › Farming and Ranching (issue #29): plots grow and enclosures stock what earns your open
+  Mastery Guild tasks the most points an hour, such as the crop closest to its "Find ×N" or a tree's first harvest. With no task left, by XP.
+- **Languages** (issue #28): Settings › Language. Nova follows the game's language when there's a translation for it. Translations are
+  made by players: copy `mods\Nova\lang\en.json` (every line Nova shows) to your language's code, translate, and send it in (see
+  Translations on Nova's GitHub page). Item, skill and place names already come from the game in its language, and now follow it when you switch
+  (the game added Simplified and Traditional Chinese in alpha.6).
+
+### Improved
+- **Fights & Loadouts:** a slot the best gear you own leaves empty shows Off and what you wear there now. Armour costs the other
+  styles accuracy (an Iron Platebody −30 Ranged and Magic accuracy), so an easy fight can be faster without it.
+- **Swapping food** no longer re-simulates fights where you never ate and never died: they are the same fight with any plain food
+  (a food with bonuses still re-checks them).
+- **Bug reports** include where the last gear tests' time went.
+- **Planning uses less memory:** about 10% less memory allocated and 3% less CPU on long plans (most with fishing), with the same plans.
+
+### Fixed
+- **Training a combat style you've never used.** With Magic at 3 beside strong melee, a Magic plan could stop at "No way to train Magic
+  at level 3 yet": the wand was only tried on the enemies you fight now, which it couldn't kill. A style you don't train yet now gets
+  its own gear tried on enemies at its level (Magic 3 → 28: blocked → about 16 hours).
+- **The Compendium fits a narrow window.** Its title and nine tabs ran past the right edge of the smallest window, cutting off the close
+  button. When the line doesn't fit, the page title now steps aside (the lit tabs still name the page).
+- **Gear tests with a full bank.** With every bank slot used, the fight copies couldn't swap gear, so a round of upgrade tests
+  kept everything and could take hours. The copies now set plain materials aside in their own bank first (your bank isn't touched).
+- **Slayer tasks from a master.** Purchases that ask for tasks from one Slayer master (Copper Slayer Permit: 5 from Satsgar) and
+  other count requirements (Harvest Farm ×10) are planned, and ones the game already counts as done are skipped. A goal can be
+  "Complete 5 Slayer tasks from Satsgar", and it counts down as you finish them.
+- **"No way to train Defence" with a dagger.** When your weapon has no stance for a skill a plan needs (no Block on daggers and
+  spears, no melee on bows), Nova now tries a weapon that has one even with Gear Tests on When I Ask, and the step says what's missing.
+- **Frame drops on Max fight simulation.** On PCs with many cores, Max ran so many game copies that the game kept pausing to clean
+  up memory (one report: paused most of the time, 9 fps). Past about three workers the game's memory clean-up is the limit, so more
+  only add pauses. Simulation now hands back workers while that happens (tested: just as many fights a minute, half the pauses) and
+  takes them again once it eases; the Combat status shows "N of M threads" meanwhile. Nova also no longer pauses the game to hand memory back when
+  your PC has plenty free.
+- **Performance window:** names memory clean-up when that's what drops your frames, instead of blaming Nova's screens.
+- **No false "memory leak" warning** on Max (issue #31): fight copies waiting for the game's memory clean-up were counted as held. A
+  copy now counts only when it's still in memory five minutes after Nova let it go.
+- **Time Savers in a narrow window:** a row wider than the window (an In Your Bank badge) kept the page in its wide layout, cut off
+  at the side. It now switches to the narrow layout by the window's width.
+
 ## 0.2.2 · 2026-12-17 · Planning fix
 ### Fixed
 - **"Planning failed" with a fishing bait or priority fish selected.** Plans that weighed fishing upgrades on the way (often
