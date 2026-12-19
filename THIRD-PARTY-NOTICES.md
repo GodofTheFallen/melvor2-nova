@@ -40,6 +40,15 @@ https://github.com/rsms/inter (v4.1)
 Nova's UI font. Shipped unmodified as `mods/Nova/fonts/Inter-{Regular,Medium,SemiBold,Bold}.ttf`, with its license as
 `mods/Nova/fonts/Inter-LICENSE.txt` (source: `src/Nova/Assets/Fonts/`). Copyright (c) 2016 The Inter Project Authors.
 
+## Fraunces, Marcellus and Chakra Petch, SIL Open Font License 1.1
+https://github.com/google/fonts (ofl/fraunces, ofl/marcellus, ofl/chakrapetch)
+
+The living themes' title faces (D-324): Fraunces on Haven, Marcellus on Gilded, Chakra Petch on Command. Shipped unmodified as
+`mods/Nova/fonts/Fraunces.ttf` (the variable font), `Marcellus-Regular.ttf` and `ChakraPetch-SemiBold.ttf`, each with its license
+beside it (`Fraunces-LICENSE.txt`, `Marcellus-LICENSE.txt`, `ChakraPetch-LICENSE.txt`; source: `src/Nova/Assets/Fonts/`).
+Copyright 2018 The Fraunces Project Authors; Copyright (c) 2012 Brian J. Bonislawsky DBA Astigmatic (AOETI), Reserved Font Name
+"Marcellus"; Copyright 2018 The Chakra Petch Project Authors.
+
 ## ActionQueue (MelvorModLoader repository): idea only, no code
 https://github.com/falorfrozen-cmd/MelvorModLoader (Mods/ActionQueue/Offline.cs)
 

@@ -86,7 +86,8 @@ Optional helpers, each with its own settings, off until you turn them on:
 - **Ranching**: keeps your enclosures stocked by your focus, repaired and petted.
 - **Bank**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
 - **Auto-Sell**: sells the game's junk items as they arrive, never anything on your keep list.
-- **Gold making**: the best ways to make gold right now, from scratch, and a run that makes the amount you ask for.
+- **Gold making**: the best ways to make gold over a long run (Net GP/H once running, every skill, all loot), and a run that
+  makes the amount you ask for.
 - **Prayer Points**: gathers a stockpile of Prayer Points the best way you can.
 - **Autopilot**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
 - **Pause All** stops every helper and the plan at once, and stays paused after a restart.
@@ -127,7 +128,8 @@ Every fight you can reach is simulated on a copy of your character to find where
 loadout for an enemy. Combat level goals plan the gear tiers a player works up through (melee metals, bows and arrows, staves, wands
 and runes) and wear each where that style trains fastest. **Fights** tries any piece on a fight at a glance, **Simulation** runs one
 fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
-spells, armour and jewellery. Still **the roughest part of Nova**: estimates can be off, and simulations take a few minutes in
+spells, armour and jewellery. Food, prayers, toolbelt and auto-eat are slots under your gear, each option simulated on the fight,
+and **What Makes It Safe** lists the single changes that would make an unsafe fight safe. Still **the roughest part of Nova**: estimates can be off, and simulations take a few minutes in
 the background after loading. It's improving release by release.
 
 ![Combat](images/13-combat-fights.png)
@@ -145,7 +147,8 @@ the background after loading. It's improving release by release.
 - **Notifications** (Settings): popups in a screen corner you pick, watches on items and skill levels ("tell me at 1,000 Oak Logs"),
   one summary of what came in while you were away, a desktop widget that opens up, and phone notifications through ntfy (off unless
   you turn them on).
-- **Settings** (the gear): eight themes including two light ones, or your own from any of them, offline progress, No Spoilers,
+- **Settings** (the gear): fifteen themes, seven of them living scenes (a black hole and galaxy, frosted glass, a lake at
+  sunset, northern lights, a forge, a gold sunburst, a neon city) with Full, Gentle or Still motion, two light ones, or your own from any of them, offline progress, No Spoilers,
   fight simulation, compact mode (only Nova's mark on the game screen), notifications, and **Keys** (change any of Nova's keys).
 - **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.

@@ -3,6 +3,62 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.0 · 2026-12-19 · Living Themes, Gold and Safer Fights
+### New
+- **Living themes** (Settings › Theme): Nova (a black hole, a galaxy and drifting stars), Glass (frosted panels over drifting colour),
+  Haven (sunset over hills and a lake), Aurora (northern lights over mountains), Forge (embers rising from a furnace glow), Gilded
+  (a slow gold sunburst) and Command (a neon city in the rain). Sections, cards and bars are frosted over the scene, each look has its own hover light and display face, and a goal reached plays a burst.
+  Motion (under Theme): Full, Gentle or Still (a still picture, the lightest). The look you know is now called Nova Classic and stays the default.
+- **Food, prayers, toolbelt and auto-eat as slots** on Combat › Fights & Loadouts and Simulation: under your gear, on the game's own tiles.
+  Click one to see every option for it, each simulated on the fight with only that slot changed, then pick one like an item. Things you
+  don't have yet (an auto-eat tier you haven't bought, a better food) show as what-ifs: Plan gets them.
+- **What Makes It Safe:** for a fight that isn't safe, the single changes that would make it safe (a food, a prayer, a toolbelt item,
+  the next auto-eat tier, a few more Hitpoints or Defence levels), each simulated, with Try. A slim strip on Fights, the full card on Simulation.
+- **Combat Simulation tries anything:** full lists for every slot, things you don't own as what-ifs, undo per change (the × on its pill),
+  locked slots, and the enemy picked on Fights carries over.
+- **Guide stat pages:** each skill opens into Overview, Stats and Actions. Every stat a skill's actions use has its own page, read from the game.
+- **Gold Runs panel** (Best Ways › Gold, Automation › Gold): what gold runs use apart from plans, with Let Nova Choose.
+### Improved
+- **Shop filters by status:** a chip each for Can Buy, Too Costly, Locked and Bought hides or shows those purchases, and Nova remembers it,
+  so you can browse everything except what you've bought (hidden to start). Above them, how much of the shop you own.
+- **Bank and Shop lists shade every other row**, like the tables elsewhere.
+- **Calmer orange buttons** on every theme: a softer orange and a smaller glow.
+- **Best Ways › Gold lists the best ways to make gold over a long run**, not ways to make one amount: Net GP/H once running, the training
+  first, all loot (rare drops at their average), every skill's best method, methods behind a guild rank. Rows open into a stacked panel:
+  where the gold comes from, the other ways at that spot (bait and priority fish), selling or making, what it takes. Prayer Points work the same way.
+- **Find Best Loadout tries your toolbelt**: each combat toolbelt slot in turn, from everything you own that fits it (a player's Desert
+  Hat on Sand Nomad Mage: 78 kills an hour instead of 59, never tried before).
+- **Opening Combat no longer starts upgrade tests**; Upgrades has a Test Upgrades button for when you want them.
+- **Quicker gear tests on short climbs:** a plan's combat climb of a day or less only tries gear it can wear on the way (Defence 35 → 46:
+  958 simulations instead of 3,160).
+- **No more +% on every gear slot**: a slot shows a +% only once you change it, and then it's what your change did.
+- **Narrow windows:** Best Ways stacks its side column under the list, and the Compendium's tabs turn compact, so nothing runs past the edge.
+- **Your loadout shows whole on Combat:** on Fights & Loadouts and Simulation the filters sit over the fights and details, so your gear
+  column starts at the top with food, prayers and toolbelt in view.
+### Fixed
+- Equip on Fights & Loadouts no longer turns off the prayers you pray.
+- **A plan's food is what your fights eat.** A plan that made Strawberry Cakes for a fight said so, but the fight ate the food you had
+  picked: the plan's food went only to Thieving's and Agility's slots. It now goes in Combat's too (when it heals at least as much as yours).
+- **Nova keeps a priority fish when it trains Fishing.** It used to turn your priority fish off on every Fishing step. A priority fish never
+  changes XP or time, only what you catch, so with Skilled Angler a plan now trains with the priority fish worth most (Raw Whale at Deep Blue).
+- **A paused plan stays paused when you restart.** Starting an action yourself pauses your plan; after a restart the plan used to carry on
+  through the closed time and take the game back from you. Now it waits for Resume on the Plan tab.
+- **Slayer task goals fight the task you have.** "Complete 10 tasks from Hans" used to wait on every task but one kind ("Step 2 waits for a
+  Slayer task"). The plan now fights your current task first (or rerolls it when it's much slower and you have the coins), then the rest.
+- **Advance my account wears what it gets.** It farmed gear like Beekeeper Coveralls and left it in the bank. Its plan now ends by putting it on.
+- **Offline, Nova makes up what a step comes up short of.** A plan a little short (2 Stone, a Silver Bar, Thieving's food, nest seeds) used
+  to stop for the rest of the night. Now it makes the rest again the way the plan did (fish and cook more food, chop and open more nests)
+  and carries on. A crop or a fight's drop still waits for you.
+- **An action you start while a plan waits stays yours.** Autopilot's filler, working ahead and the offline fallback leave it alone, and the
+  plan pauses when its wait ends instead of taking the game back.
+- **Nova puts your settings back when a plan ends:** priority fish, fishing and Hunting bait, and reward modes like the Anvil's.
+- **Crops survive a restart.** A plan picked up at launch keeps its growing and queued crops and its compost.
+- **Fresh Runecrafting plans no longer stop at step 1.** A guild rank needed to train a skill no longer takes a task that needs that training.
+- **A plan with many goals fits.** The strip under the game and the widgets show its first two goals and "+ N more" (the whole list
+  on hover); a long list used to stretch the strip across the screen.
+- An empty offhand after a two-handed weapon no longer stops a simulation ("couldn't be put on").
+- A style's first gear tier also tries the easiest enemies at its level (a Magic 3 climb could miss its wand).
+
 ## 0.2.3 · 2026-12-18 · Languages, Guild Tasks and Smoother Max
 ### New
 - **Grow for / Stock for: Guild Tasks** on Automation › Farming and Ranching (issue #29): plots grow and enclosures stock what earns your open
