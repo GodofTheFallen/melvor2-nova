@@ -33,7 +33,9 @@ You don't have to finish. A line you leave English, or leave empty (`""`), shows
 ## Rules for a line
 
 - **Keep `{0}`, `{1}`, `{2}`.** A number or a name goes there (`{0} fights` might show as `27 fights`). You can move them
-  (`"{1}: {0}"`), but each one must still be there. A line whose `{…}` don't match the English is skipped and stays English.
+  (`"{1}: {0}"`). You may leave one out where your language doesn't need it: in `{0} item{1}` the `{1}` is the English
+  plural "s", so `"{0} 件物品"` is right. A line with a `{…}` the English doesn't have is skipped and stays English.
+- **Keep `{Names}` in formulas** (Guide lines such as `({BaseXp} + {FlatXPGained})`): they're the game's own stat names.
 - **Keep `\n`.** It starts a new line. In tooltips, the first line is the title.
 - **Keep symbols** such as `·`, `›`, `✓`, `▶` and `×`. They're part of the layout.
 - **Watch the length.** Buttons and tabs have little room. A short word is better than a long exact one.
@@ -42,7 +44,7 @@ You don't have to finish. A line you leave English, or leave empty (`""`), shows
 
 ## Which language Nova uses
 
-Nova follows the game's language when there's a file for it (`zh-CN.json`, or any `zh-…` file for Chinese). Settings › Language can
+Nova follows the game's language when there's a file for it (the game's Simplified Chinese uses `zh-CN.json` and Traditional `zh-TW.json`, else any `zh-…` file). Settings › Language can
 pick another one, or English.
 
 ## Sending it in

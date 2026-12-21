@@ -3,6 +3,78 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.1 · 2026-12-20 · Best Loadouts, Quests and Gold
+### New
+- **Find Best Loadouts, a card per style and stance.** The button sits beside the enemy's name. Each card is one skill a style trains
+  (Melee: Attack, Strength, Defence; Ranged: Ranged, Defence; Magic: Magic, Defence), measured against what you wear now in that
+  stance: XP an hour and the change, kills, lowest health and its main supply. Click one to compare it with your setup, then Use This
+  or Plan It.
+- **Plans fight in what Find Best finds.** For the fights a plan uses, and each combat skill's best few, Nova runs the same search as
+  Find Best (gear, weapon, stance, spell, prayers, potions) in the background, and the plan can fight in the result. It pays for what
+  that setup uses (Prayer Points, arrows, runes, potions), so a setup that burns Prayer Points or eats a lot is only taken when it's
+  faster overall. Other fights close to the best get a quick try with prayers, and a full search when that comes close too, so a fight
+  that only wins with prayers isn't missed. Dungeons are searched like any fight. A setup that fires ammo is also tried with the
+  ammo you hold most of.
+- **Dungeons are planned and geared like any fight.** Kills inside a dungeon count toward kill tasks: Mastery Guild tasks for a
+  dungeon's boss (the Venom Queen, the King Black Dragon), quest kills and "kill N" goals plan the runs they need. Quest dungeons
+  (Stonehopper Cave, the Abyssal Vault) are simulated and planned, with the gear their entry needs kept on.
+- **Combat has a Slayer tab:** your tasks, the kills left, the time at your best safe fight, and Reroll. Click a task to open its fight.
+- **Every way to make gold, ranked.** Best Ways and Automation › Gold list every spot and setting Nova can plan (the best 50 spots, the
+  best fights and each skill's best), with a skill filter. An opened way lists everything it sells: each stage, what's sold on the
+  way, nests and chests opened, rare drops at their average. The list is planned again every 30 minutes.
+- **Agility techniques on the Skills page.** Pick Agility and its techniques sit under it. Pick one and the courses rank by its XP an
+  hour, with the best course, the time to its next level, the obstacles you meet and what it opens, and Plan.
+- **Simplified and Traditional Chinese (简体中文, 繁體中文)**, translated by LIN24420 and kaoru0429. Pick one under Settings › Language,
+  or Nova follows the game's language. The Guide's own text can now be translated too.
+
+### Improved
+- **Hunting, Areas and Agility as lined-up tables.** A dungeon's waves end with its Whole Run (runs, XP, gold and food an hour, or how
+  far you got). Enemies that only live in a dungeon read "In the dungeon run".
+- **Drop Table column:** where an action rolls several loot tables (Thieving's common, rare and completion loot; Fishing's fish, junk
+  and specials), Chances says which one each item comes from.
+- **Rates an hour show their working:** hover a Per Hour on the Skills page for the sum (918 attempts × 51.3% success × 1.8% common
+  loot × … = 38.1 Lockpicks).
+- **A stuck upgrade doesn't stop your plan.** When a step of an optional upgrade can't be done, the run leaves that upgrade out and
+  carries on, and Home asks for a bug report. A step your goal needs still stops the plan.
+- **Report A Bug is easier to find:** red, and at the top of Plan and Settings too.
+- **Find Best Loadout is more thorough.** It finds Ranged and Magic setups while you wear melee armour (Ranged on a Golbin: 10,000 XP an
+  hour, was 66). Its top picks are checked over a longer fight, so a +11% prayer or food makes it in, and a setup as fast but clearly
+  safer wins. Its prayers reach your loadout, and prayers that can't act in the fight are skipped.
+- **Plans use your best gear from the bank** for every combat skill and in every area they open (a quest plan farmed bare-handed for
+  3 days with an Iron Mallet in the bank, now 19 hours; Defence on Magic Cows 3,100 → 9,900 XP an hour with the sword you own).
+- **Quest bosses get better gear tried on them:** your best gear from the bank, heavy hitters on armoured enemies, and short fights
+  you eat through by hand, instead of days of training.
+- **Gold ways count all they bring in:** nests and chests opened and sold (Yew Tree 36.9k GP/H, was 26.8k), whole chains (cooked Whale
+  188k, was 80k) and rare drops. Small gold goals stop at the goal (500k by cooked Whale 3h 4m, was 5h 57m).
+- **Plans for account progress pick upgrades that really save time** (Thieving +10 levels about a third faster, Hunting and Mining a quarter).
+- **Less memory churn while idle.**
+
+### Fixed
+- **Quests:** The Path to Melvor, Rocky Rumble and Dungeon Breakout plan through. Pointy Preparation's first steps take seconds, not
+  hours (your own bow and arrows). A single craft gets its whole recipe (Stonehopper Gloves wanted 25 Mithril Bars, the plan had 24).
+  No re-plan for gloves the plan puts on itself. A quest boss you can't beat yet names its enemy, so gear gets tried on it (#36).
+- **A guild task step ends on the game's own count (#35):** doubled catches stopped "catch 4,000 fish" at 3,998.
+- **Fishing for a special catch uses the bait that helps it** (Glowfin Bait for Lemon Chests) (#37). Fishing steps don't stall on a
+  bait the game won't take off.
+- **Gold (#34):** Glowing Rift lists its best setup, a chest key in your bank counts, and gold ways read Ready or Needs Training by
+  their own plan.
+- **Find Best's style cards are of their style**, and a fight with no kill says why ("only Ranged can hurt it", "the area is dark").
+- **Fights:** food switches before it runs out, a fight with throwing hammers doesn't go on bare-handed when they run out, "Fight
+  with" holds for Slayer tasks, safety checks count armour the way the game does, and each enemy's simulation starts without the
+  last enemy's effects.
+- **Plans don't buy a shop upgrade just to use an equally good recipe** (The Path to Melvor bought the Quality Hopper for 2,500
+  Mithril Bars).
+- **Items used up per action:** the Rabbit Oven Mitts and 11 potions and tools are used once per action, not 2-3 times, and items
+  used up only sometimes (Seaweed, Soot: 10% of items gained) say so.
+- **Several seeds from one Thieving stall don't take a run each.** Agility plans count every technique's Difficulty Met bonus.
+- **Find My Next Three shows it's working** when you ask again (#33).
+- **Upgrades:** ones got inside another's chain are ready when bought, one moved after your goal still unlocks, and notes say what
+  an upgrade really does.
+- **Translations:** a line may leave out the English plural `{1}` (no more stray "s"), and the Guide's table headers translate
+  (#38, #39).
+- **Layout:** Home and Hunting fit the narrowest window, Home's plan strip fits long plans, number boxes fit their numbers, a rate's hover stays on Hunting, the Bank's
+  next space names an item cost, and the Compendium counts the game's 17 quests.
+
 ## 0.3.0 · 2026-12-19 · Living Themes, Gold and Safer Fights
 ### New
 - **Living themes** (Settings › Theme): Nova (a black hole, a galaxy and drifting stars), Glass (frosted panels over drifting colour),
