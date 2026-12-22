@@ -128,7 +128,8 @@ Every fight you can reach is simulated on a copy of your character to find where
 loadout for an enemy. Combat level goals plan the gear tiers a player works up through (melee metals, bows and arrows, staves, wands
 and runes) and wear each where that style trains fastest. **Fights** tries any piece on a fight at a glance, **Simulation** runs one
 fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
-spells, armour and jewellery. Food, prayers, toolbelt and auto-eat are slots under your gear, each option simulated on the fight,
+spells, armour and jewellery. **Slayer** shows your task, every enemy your master can give with its XP and coins an hour, whether a reroll is worth
+it, and which enemy to block. Food, prayers, toolbelt and auto-eat are slots under your gear, each option simulated on the fight,
 and **What Makes It Safe** lists the single changes that would make an unsafe fight safe. Still **the roughest part of Nova**: estimates can be off, and simulations take a few minutes in
 the background after loading. It's improving release by release.
 

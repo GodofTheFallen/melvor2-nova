@@ -3,6 +3,50 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.2 · 2026-12-21 · Slayer page and sharper fights
+### New
+- **Combat › Slayer is a full page.** Your task with its time left and what it's worth an hour, every enemy your master can give
+  with Slayer XP, coins and your training skill's XP an hour at its best safe fight, whether the task is worth a reroll, your block
+  slots with the enemy worth blocking first, and how far the next masters are.
+
+### Improved
+- **Find Best Loadouts is faster and gives the same answer each time.** Two of its searches run side by side, each setup is tried
+  for the full 4 hours once instead of a quick hour first, and a search you've run before answers at once. While it runs, "Trying
+  gear from your bank" waits for it instead of slowing it down. In testing, all eight cards came in about 40% sooner, and a search
+  asked again took under a tenth of a second.
+- **Each card is compared with your setup as you have it, prayers on.** When nothing beats what you have on, the card is your setup
+  and says "nothing to change", with no percentage. A card that loses to your setup because yours isn't safe says so.
+- **The Simulation page names your stance** (and a magic weapon's spell) instead of "As in game".
+- **"Trying gear from your bank" shows its first step's progress** ("your weapons on 43 fights first: 1,204 of 4,128") instead of
+  sitting at "0 of 43 fights" for most of a minute.
+- **Simplified and Traditional Chinese updated** for 0.3.1's new text (490 lines), by kaoru0429.
+
+### Fixed
+- **A quest could stop at a step it was on ("The Path to Melvor (Step 3) is active").** After a game update, a recipe or spot shown
+  only during a quest step read as locked by something Nova can't plan, so The Path to Melvor stopped at its Stonehopper Smoke-Out
+  until the game was restarted. Quest steps now read the same before and after a restart (#42).
+- **Buttons could need a second click while fights were being simulated.** New results rebuild the page every few seconds, and a
+  rebuild between pressing and releasing the mouse lost the click. Nova now waits for the button to come up before it rebuilds.
+- **A plan could train Ranged in melee armour at one kill an hour.** Melee armour all but zeroes Ranged accuracy, so a crossbow tried
+  over it killed one Golbin Scout an hour: "safe", and a plan took it, needing thousands of days and 64 million bolts. A fight where you
+  land under 3% of your attacks is no longer one Nova uses.
+- **Combat upgrades and gear tiers are measured in the gear your plans fight in.** Before, a weapon or armour piece was tried with
+  the rest of what you were wearing, so with skilling gear on, a Rune Mallet was tried with no armour and valued at about half.
+- **"Let Nova choose" could pick cheap combat gear that saves nothing** (Stone Boots "saving ~75 days" on a high-level account). It now
+  checks your best owned gear for every combat skill before weighing combat upgrades, and an upgrade that opens a skill you can't
+  train yet is valued by how fast it trains it.
+- **Two-handed weapon tiers were left unmeasured when your fighting gear had a shield.** The trial kept the shield, the game took it
+  off, and the trial was thrown away. A two-handed tier now drops the shield (and a shield drops a two-handed weapon) as the game does.
+- **Switching a prayer on or off made every fight be simulated again.** The fights behind Find Best, the Combat page and your plans
+  were thrown away each time, so putting a card's prayers on and searching again could take over a minute. A prayer you have on
+  doesn't change any simulated fight (each prays only its own setup's prayers), so the fights are kept: that search now answers at once.
+- **Find Best offered a weaker prayer than the one you had on.** A quick hour of a slow fight read Powerful Strength 10% low, so
+  Piercing Light with Strength won the card while your Piercing Light with Powerful Strength was better (14,442 against 13,249
+  Strength XP an hour on a Spirit Stag).
+- **Use This listed your own stance and prayers as changes,** and the card said your own setup was 20% better than itself.
+- **The Simulation page could show the numbers of the stance you had before** after you changed stance in the game.
+- **A card could promise 0 XP** (the best safe setup trained none of that skill): it now says none is safe yet.
+
 ## 0.3.1 · 2026-12-20 · Best Loadouts, Quests and Gold
 ### New
 - **Find Best Loadouts, a card per style and stance.** The button sits beside the enemy's name. Each card is one skill a style trains
