@@ -40,8 +40,8 @@ same `Nova` folder.
 
 ## Light on your PC
 - **CPU:** planning and fight simulations run in the background, off the game's own frame. A plan you're waiting on comes first:
-  other background work waits its turn and simulations drop to one thread until it's done. Fight simulation has **Off / Light / Full / Max**
-  (Light: one thread; Full: one per 4 cores, at most 3; Max: all your cores but 2), and planning has **Quick / Balanced / Thorough**, with a time limit on the
+  other background work waits its turn and simulations drop to one thread until it's done. Fight simulation has **Off / Light / Standard / Full**
+  (Light: one thread; Standard: one per 4 cores, at most 3; Full: one per 2 cores, at most 6), and planning has **Quick / Balanced / Thorough**, with a time limit on the
   longest plans.
 - **Memory:** everything Nova keeps in memory has a size limit, so a long session doesn't keep adding to it.
 - **Disk:** about 30 MB in `mods\Nova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
@@ -97,7 +97,8 @@ Optional helpers, each with its own settings, off until you turn them on:
 ### Compendium: the whole game, from your point of view
 Every item, enemy, area, dungeon, skill action, shop purchase, pet, quest and game rule, each showing what it means for **you**: what
 you have, what's open, what's safe for you to fight, and the quickest way for you to get something. Names are links, with Back and
-Forward across the whole Compendium, and pins for what you keep coming back to.
+Forward across the whole Compendium, and pins for what you keep coming back to. **Best Ways** ranks the ways to make gold, Prayer Points and
+food from your levels, gear and bank, with everything each one needs counted.
 
 ![Compendium](images/05-compendium.png)
 ![An item: every way to get it, at your rates](images/06-item.png)
@@ -197,8 +198,8 @@ modest PC, set fight simulation to Light and planning to Quick.
 
 **What happens while I'm offline?** With Nova (Settings → Offline progress, on by default), your plan and the automations keep going
 step by step while the game works out your time away, also with the game closed: a plan running when you closed it is picked up at
-launch. A step that needs you waits until you're back, and the Plan page says in green or red whether a plan runs offline. Nova Planner
-does nothing offline.
+launch. If bad luck leaves a step short, Nova gets what's missing and goes on. A step that needs you waits until you're back, and the Plan
+page says in green or red whether a plan runs offline. Nova Planner does nothing offline.
 
 **Can I have both editions?** One at a time: both use the `Nova` folder.
 

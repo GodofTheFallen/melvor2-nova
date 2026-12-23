@@ -3,6 +3,79 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.3 · 2026-12-22 · Faster everywhere, and plans that shrug off bad luck
+### New
+- **Compendium › Best Ways › Food.** Every food you can make, ranked by the healing it makes an hour with the whole chain counted
+  (the fishing, the farming, the grain, the cooking) from your levels, gear and bank. Pick a buff beside the title to see only the
+  foods that give it, open a food to see where its time goes, and plan a count of it from its card. The best food for each food slot
+  is on the right.
+
+### Improved
+- **Fight simulations run about two and a half times as fast**, and gear comparisons ten times or more: Find Best, the Combat page's lists and the
+  first plans after loading are ready sooner, with less work for your PC. A full Find Best over every style now takes about ten seconds,
+  where it took half a minute, and the game no longer stutters along with it.
+- **Find Best picks better.** The closest setups now fight eight more hours against each other before one is chosen, so lucky short tests no
+  longer decide it, and plans use the very same numbers.
+- **XP rates of simulated fights are what you get at your level now.** They ran a few percent high before, and much higher for low levels,
+  because the simulated character levelled up along the way. Your saved fights are simulated again in the background once.
+- **Plans are ready much sooner, and the game stays smooth while they're made.** A small goal now takes half a second to a second, where it
+  took two to five, and a long one about a third less. The screen barely stutters meanwhile.
+- **Plans hold up better against bad luck.** A step now makes enough of its materials for an unlucky run, not only an average one, and a
+  plan never counts on gold or items it won't have by then. In tests, plans played from start to end without a hitch went from about 65 in
+  100 to 94 in 100, and take the same time. In the rest, Nova gets what's missing and goes on.
+- **Offline, a plan that runs short gets more and goes on.** Offline a plan can't be worked out again, so bad luck used to leave it waiting for
+  you. Now it makes, gathers or buys what's missing itself. In 880 test runs offline, 6 stopped early, where 87 did before. A plan that
+  needs a new Slayer task still waits for you, and says so up front.
+- **Simulation speed is now Off, Light, Standard or Full.** Max is gone: with that many threads the game spent its time cleaning up memory, and
+  short runs took twice as long as on Standard. If you had Max, you're on Full. Plans use more threads than before on Standard and Full, so
+  they're ready sooner.
+- **Goals you can't finish yet are answered in seconds.** A quest or guild rank with parts out of reach could plan for well over a minute; now
+  it takes a few seconds and says what is missing. Long guild rank plans are quicker too.
+- **Plans open what you have first.** Geodes, chests and nests in your bank are opened before Nova sends you to gather the same things.
+- The game no longer stands still for a second or more when Nova plans in the background while fights are simulated.
+- When a plan waits for fight simulations, Home and the plan drawer show how far they are and how long is left.
+- Skill loadouts measure their gains again when your gear or levels change, and their pages and Home answer a click at once.
+- The Bank, Home and the plan drawer do less work each second, and Nova hands memory back only while your mouse is still.
+
+- **Nova can be translated in full lines.** About 1,500 more lines go through the language files: lines with names or numbers in them, the Guide,
+  tooltips and the included plans. Simplified Chinese is updated by LIN24420 and GodofTheFallen (#28, #43, #44, #45). Many lines are new, so
+  parts show in English until translators get to them, and a plan's own reasons and warnings are still English only.
+
+### Fixed
+- **"Run this N times" goals could go on for ever.** With bait on, an Anvil recipe, or a goal from Best Ways › Your Bank Can Make, the count
+  never went down. It does now, and a run that ever repeats a step without getting anywhere pauses and tells you.
+- **A plan could wait for fight simulations that had already finished.** Mostly with Ranged and Magic goals: "Testing combat upgrades: N to go"
+  stopped counting and the plan never got its upgrades.
+- **A crop could be planted again and again.** When the rest of a plan used a harvest right away, the crop never counted as done: the plan
+  planted it again and waited for it.
+- **Autopilot no longer stands idle while its own plan waits for a crop.** It filled your plans' waits with something else, but not its own: a
+  Mastery Guild rank that only needed herbs to grow meant over an hour of nothing (#46). With "Advance your account" on the list, your
+  lowest skill trains meanwhile. It also no longer tries to fill a wait with the Grain Mill, which runs beside everything else anyway.
+- **Autopilot could take its own action for one of yours.** What it had started to fill a wait counted as something you were doing, and Autopilot
+  stood back until you stopped it.
+- **A plan could stop overnight in the middle of a training fight.** If the gold the fight had earned was spent meanwhile, Nova read the fight as
+  making no progress and left the rest of the plan waiting for you. Training steps are measured by their XP now, and the step shows it.
+- **A paused or waiting plan no longer leaves its fight running unwatched.** When a plan paused by itself, re-planned, or waited for you while
+  you were away, the game carried on with the fight and Nova's checks for food, prayer points and ammo had stopped. They go on now.
+- **If you ever die in a plan's fight, the plan stops and tells you what you lost.** It used to start the same fight again. Autopilot skips that
+  entry until you press Try Now and goes on with the rest of its list.
+- **Seeds gathered for a crop that's already growing were gathered twice.** Farming planted them as they came in, so the gathering step saw none
+  in your bank and kept going. Planted seeds count now.
+- The tour's Best Ways cards point at the right things whichever list you left open.
+- Gear a plan takes for its fights says how long the plan fights with it, where it could read "saves nothing".
+- Step times and "time left" no longer count your PC's sleep twice.
+- A run that hits an error several times in a row pauses and says why, instead of trying again for ever.
+- A run no longer keeps the last character's plan, picks or readings after you switch characters.
+- Clicks in the plan drawer could be lost while the run moved on a step.
+- If another program (a backup or a virus scanner) held one of Nova's files at the wrong moment, your settings could be replaced with new ones.
+- Mastery Guild combat tasks that finish partway through a fight read as slower than they are.
+- Farm plots are only bought when their requirements are met.
+- Astrology picks for one skill no longer count a bonus that belongs to another (Beastcrafting XP was counted for Crafting).
+- A plan no longer waits for one more lucky drop when your bank already holds enough.
+- In other languages, some of Nova's lines were missing from the Log.
+- A few places showed the game's internal names ("SunlitStretch", "Brew Potion Category") instead of words.
+- The Automation page fits the narrowest window on the living themes.
+
 ## 0.3.2 · 2026-12-21 · Slayer page and sharper fights
 ### New
 - **Combat › Slayer is a full page.** Your task with its time left and what it's worth an hour, every enemy your master can give
