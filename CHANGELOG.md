@@ -3,6 +3,105 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.4 · 2026-12-23 · Your own notes, and shorter plans
+### New
+- **Notes: a notepad, checklist and task manager of your own.** Press **Ctrl+N** or the pencil in Nova's top bar, over the game or in Nova.
+  - Write notes, lists and headings, share them as a code or text, and get deleted ones back from the Trash for 30 days.
+  - Type a task like "5k coal", "Smithing 85" or "Kill 200 Golbins" and it counts by itself and ticks when it's done.
+  - Pin a note to the game's screen: all of it, the next three tasks, or folded to one line.
+  - The big window has all your notes and a task board, and any live task can go onto the Plan tab.
+- **Luck Board: how lucky are you?** Press **=** for the calculator. The sum box is as before, and under it:
+  - **Your Luck** ranks every drop you've had a go at, and pets, from the unluckiest or the luckiest: "None in 1,900 kills, 1 in 1,262". **Still Missing** lists only
+    what you have none of yet, and the search box finds any drop, pet or enemy, also one you haven't tried for.
+  - **Odds** says where you stand on one: how many of 100 players would have it by now and when most do, or how your count compares with everyone else's.
+    Search any drop or pet, click one of yours, or type the odds, the tries and what you got.
+  - It counts your own kills, pickpockets, chests opened and animals caught, not what you bought or made. Thieving bonuses change the odds, so it shows yours as they are now too.
+- **What uses up a consumable.** The Guide has a Consumables page (under General): every potion, lantern, charm, ammo, bait and tool that gets used up, and
+  whether one goes per turn, per hit or per enemy. An item's page in the Compendium says it at the top too.
+- **Auto-eat explained.** The Guide has an Auto-Eat page (under Combat): when you eat and how much, what efficiency does, what each tier gives, costs and needs,
+  and everything else in the game that changes it, with your own numbers for combat, Thieving and Agility.
+  - Search finds it, and any search now finds words that aren't next to each other, such as "auto eat efficiency".
+- **Imbuements and combat effects.** The Guide has a page for imbuements: what each does, its chance and its runes. Combat Effects says what every effect does and what gives it
+  (most of it was blank), and that resistance cuts poison, burns and stings once but Bleed twice. Item pages, the item search and enemy pages name the effects gear and passives put on somebody, such as poison, burn or stun.
+- **Imbuements in Magic fights.** Find Best, plans and the Simulation page now use them: Nova tries the strongest one you've unlocked for your wand or staff, counts its runes
+  and switches it on where it helps. Before, only the one you had selected counted, and its runes weren't planned.
+  - The Simulation page has a Spell and an Imbuement row under your stance: click one for every choice your weapon allows, each simulated on that fight,
+    with the ones a few Magic levels away as what-ifs.
+- **Spells with an attack of their own.** Hypnosis, Lightning Shock, the Astral spells and the rest hit up to four times a turn, and most need one staff or
+  sceptre in hand. Find Best and plans now know which weapon casts what, and try the strongest one next to the strongest plain spell. Before, Nova went by
+  max hit alone and saw such a spell only while you already held its staff.
+- **What opens an enemy or area.** The Compendium shows each requirement with a ✓ or ✗, your level beside the ones you're short of, and counts that are up to date,
+  such as "✗ Slayer Level 80 (you have 15)". An enemy you can't reach yet is marked Locked.
+- **What an enemy attacks with.** Its Compendium page and the Simulation page's right side list each attack, the normal one too: how many of its turns it takes, its damage
+  and the effects it can put on you, with what those do.
+- **Progression Route shows what upgrades into what.** A ring or amulet made from another one stands right after it with an arrow, such as Silver Ruby Ring → Royal Bee Ring.
+  Hover any piece for its stats next to what you wear, and click it for its page in the Compendium.
+- **Supporters.** The star at the top right of Nova opens a page that thanks the players who help keep Nova free. New names arrive with each update.
+  Any supporter who would rather not be listed only has to say so.
+- **Use This Plan Now.** While Nova looks for a shorter plan it says what the best one so far takes, and one click takes it.
+
+### Improved
+- **Autopilot says when it stops picking.** With the game closed Nova can't make new plans, so Advance My Account finishes the upgrade it's on and
+  picks the next one when you're back. Its pill said "Works offline". Now it says "current plan only", and a line under it names what takes over.
+- **Mastery Guild ranks take less time.** Over the 56 ranks Nova can plan for one test character, plans are 12% shorter on average: Journeyman Rancher
+  34 days → 11, Skilled Rancher 51 → 23, Prime Astrologer 28 → 17, Skilled Chef nearly 6 days → just over 3. The times on the Masteries page follow.
+  - Nova counts everything a task needs first: the levels, the shop purchase, the first animal to trap, the land and enclosure, or another rank.
+    Before, a task that looked like minutes could take days.
+  - Tasks that need the same training or purchase share it, and different animals and crops count as growing at the same time.
+  - A finished plan's tasks are looked at again, and the ones that cost more than they give are swapped out.
+- **Shorter long plans.** Nova tries its upgrades in more than one order, starts with the ones that save the most, and counts that you go on while crops
+  grow. For the same character Smithing 99 comes 18% sooner, Cooking 99 16% and Crafting 99 7%.
+- **Plans speak your language.** Steps, reasons, warnings, upgrades and what Nova says while it runs were English only; they are in the language
+  files now, and so are the last lines around the game that stayed English: the rings on Home and the desktop widget, the plan's offline line, Autopilot's
+  list, what Nova did while you were away, how a rate is worked out, Collectables and the Guide's combat stats. Lines a translator hasn't reached yet
+  still show in English. Simplified Chinese is up to date with 0.3.3's lines, thanks to GodofTheFallen (#47).
+- **A lucky drop can shorten the plan you're on.** When a tool, a piece of gear or half a chest key that would speed up the work ahead turns up, Nova plans again
+  and uses it. On one save the Rancher's Belt went from 21h 42m to 1h 7m once both halves of the chest's key had dropped.
+- **Plans get through a night away more often.** When a step couldn't start while you were away (a full bank, say), the plan stopped until you came
+  back. Now Nova tries it again after a while, and Autopilot fills the time between.
+- **The plan panel no longer hides the game's icons at the right edge.** Toolbelt, Mastery Guild tasks and Rare Events move out beside it while it's open.
+- **More upgrades are tried on your fights.** Astrology nodes and shop purchases for accuracy, enemy respawn time, ammo, prayer points and protection
+  were missed, and more of them when the game isn't in English.
+- **Fights with armoured enemies are guessed much better.** An enemy's armour breaks when one hit is twice the armour, not when a hit reaches it. Nova's quick
+  guesses, which pick what gets simulated and stand in for gear you're far from, were typically 18% too fast there and are now within 5%. The Guide says it
+  right too.
+- **Plans of a few levels are made with a quarter less work for your processor**, combat ones with nearly half less. Long ones can take a minute or two
+  more to make, for a shorter plan: Use This Plan Now ends the wait. Planning Effort now says how long a plan can take in all.
+
+### Fixed
+- **The food or potion you had on could make a plan choose a worse one.** With Cod Sushi selected for Thieving, a plan wanted to make Salmon Sushi, and
+  without it Cod. Nova now weighs what you're using and what you aren't in the same way.
+- **Bonuses that count only sometimes didn't say so.** Green Dragonhide's extra protection counts only against Slayer tasks, for one. Item pages, cards and tooltips say when
+  now, and a fight whose Slayer task runs out is judged without it.
+- **Slayer XP on the Fights and Simulation tabs, and Find Best for Slayer.** With Slayer picked, the XP an hour could be far too low when your task had few kills left, and Find
+  Best often said what you wear is already the best. Both now count the kills: on one fight it found 30% more Slayer XP an hour.
+- **Trying a wand or staff of another element failed.** The Simulation page kept the spell of the old one; it now takes the strongest you can cast with it.
+- **Autopilot could wait for you to stop its own action.** After a restart, a Nova update or a night away it could take what it had started itself for
+  yours, and do nothing until you stopped it. It now remembers what it started, and says which action it waits for.
+- **A plan's progress ring said 100% with hours to go.** The ring and bars now follow the plan's time, and the time left counts what is already growing,
+  by each plot's own clock.
+- **Small fixes on the Plan and Automation pages.** On the living themes the running plan's box had no background and Automation's side panel sat off-center. On the
+  timeline, crops that grow side by side had their names written over each other.
+- **Detours for materials a plan didn't need.** Nova held materials against bad luck even where one craft was sure to be enough: 11 hours of Silver Ore
+  for a second pickaxe nobody asked for.
+- **Recipes behind an Astrology node.** Nova left out the levels the node itself needs, so a plan could train Astrology for days to use one recipe.
+- **A fight could come before the last piece of the set it is fought in.** Magic 99 had three steps with a shield that wasn't made yet.
+- **Tested gear could read up to 1% too good.** A simulated copy of your character could win a pet and keep its bonus for the next test.
+- **A plan forgot what it had already done in the middle.** After an upgrade it could lose sight of guild ranks and tasks it had finished.
+- **Long plans that came up a little short of materials.** When Nova moved an upgrade to an earlier point of a plan, the steps after it still counted on
+  what buying it later would have left over (Smithing 99 was 48 coal short).
+- **The tour was wrong about what a safe fight is.** Your health never went under 5% (not 15%) in up to 4 hours of game time, tested on a copy of your character.
+- **A cheap upgrade could be passed over.** Tools that fit two slots, like scarecrows, were judged by the slot that takes 60 days to open.
+- **Astrology nodes with a combat effect say what they do.** Seven major nodes, like "On Hit: Gain 1 stack of Melee Chaining", had no description where you pick nodes,
+  and Nova also tested them on fights in a style they do nothing for.
+- **Why Nova can't plan an item yet.** It could name levels to train when the real stop was something else: Super Slow Potion read "needs Herblore 85", but its Sandstone
+  only comes from two dungeons you may not be able to fight safely yet. Nova names what's in the way now.
+- **A plan could stop at an Astrology node you already had.** A Mastery Guild rank can want both a number of nodes and one by name; when the first step took
+  that node, the next one said there weren't enough minor nodes, and offline the plan ended there.
+- **Gear with a level to wear it, in a skill's own slots.** 47 pieces ask for one: the Agility outfits, Hunting's camo and satchels, Fire Wizard Robes for Thieving. A plan could
+  make one before you could put it on. Plans reach the level first now, the loadout page says "Needs Agility 60", and trying it early no longer blames a full bank.
+- **"Your weapon has no stance that trains Defence".** Nova meant to say this when a combat skill can't be trained with the weapon you hold, and never did.
+
 ## 0.3.3 · 2026-12-22 · Faster everywhere, and plans that shrug off bad luck
 ### New
 - **Compendium › Best Ways › Food.** Every food you can make, ranked by the healing it makes an hour with the whole chain counted

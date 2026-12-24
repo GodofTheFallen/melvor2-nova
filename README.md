@@ -152,7 +152,10 @@ the background after loading. It's improving release by release.
 - **Settings** (the gear): fifteen themes, seven of them living scenes (a black hole and galaxy, frosted glass, a lake at
   sunset, northern lights, a forge, a gold sunburst, a neon city) with Full, Gentle or Still motion, two light ones, or your own from any of them, offline progress, No Spoilers,
   fight simulation, compact mode (only Nova's mark on the game screen), notifications, and **Keys** (change any of Nova's keys).
-- **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
+- **Notes**: press **Ctrl+N** anywhere for your own notes, checklists and tasks. A task like "5k coal" or "Smithing 85" counts by itself and ticks
+  when it's done; pin a note to the game's screen, or sort everything on a task board.
+- **Quick calculator and Luck Board**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)). Below it, the odds of any drop or pet and how
+  lucky you've been: every drop you've had a go at, from the unluckiest or the luckiest, or only what you're still missing.
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 
 ![Settings and themes](images/24-settings-themes.png)
@@ -175,8 +178,12 @@ the background after loading. It's improving release by release.
 **Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over.
 **Uninstalling:** delete `mods\Nova`.
 
-**"An Application Control policy has blocked this file"**: Windows Smart App Control blocks mod DLLs that aren't signed yet. Turn it
-off under Windows Security → App & browser control → Smart App Control, or wait for a signed release.
+**"This mod did not start: Nova"**: the reason is in `MelvorModLoader.log`, next to `Melvor2.exe` in the game's folder, on the line with
+"Mod FAILED to load". The file is written again at every start.
+- **"An Application Control policy has blocked this file"**: Windows Smart App Control blocks mod DLLs that aren't signed yet. Turn it
+  off under Windows Security → App & browser control → Smart App Control, or wait for a signed release.
+- **Anything else**: update the game in Steam and unzip Nova again over the old one (your settings and plans stay). If it still doesn't
+  start, [open an issue](https://github.com/Xmitty/melvor2-nova/issues) with that file.
 
 ## Known issues (beta)
 - **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can turn them down or off on
@@ -198,7 +205,8 @@ modest PC, set fight simulation to Light and planning to Quick.
 
 **What happens while I'm offline?** With Nova (Settings → Offline progress, on by default), your plan and the automations keep going
 step by step while the game works out your time away, also with the game closed: a plan running when you closed it is picked up at
-launch. If bad luck leaves a step short, Nova gets what's missing and goes on. A step that needs you waits until you're back, and the Plan
+launch. If bad luck leaves a step short, Nova gets what's missing and goes on. A step that needs you waits until you're back. New plans wait
+too: Autopilot's Advance My Account finishes the upgrade it's on, then Train A Skill or Make Gold from your list fills the rest. The Plan
 page says in green or red whether a plan runs offline. Nova Planner does nothing offline.
 
 **Can I have both editions?** One at a time: both use the `Nova` folder.
@@ -218,8 +226,7 @@ names already come from the game in its language.
 - **Use one** (Nova 0.2.3 or newer): put the file in `mods\Nova\lang\` and pick it under Settings → Language. Nova follows the game's
   language when there's a translation for it.
 
-Some of Nova's text is still English in every language for now (status lines, the log, plan steps). More of it becomes translatable
-version by version.
+A line without a translation yet shows in English.
 
 ## Reporting a problem
 Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**),
