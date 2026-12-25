@@ -15,7 +15,7 @@ with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it;
   (Plan settings › Slayer Coins › Keep My Coins turns that off).
 - **Pause for combat simulations** (Combat, next to Re-simulate). Stops testing fights and gear in the background when you want your whole PC. The results so far stay in use, and
   Resume goes on where it stopped. It also ends when you ask for a test or restart the game.
-- **Thank you, Laxx and Kat!** Nova's first two Hypernova supporters, now at the top of the Supporters page (the star at the top right). Each has a moving banner with a hypernova of their own:
+- **Thank you, Laxx and Kat&Rat!** Nova's first two Hypernova supporters, now at the top of the Supporters page (the star at the top right). Each has a moving banner with a hypernova of their own:
   a star gathers, bursts, lights up the name and leaves a black hole.
 
 ### Improved
