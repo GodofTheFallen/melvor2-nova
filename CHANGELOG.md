@@ -3,6 +3,55 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.3.5 · 2026-12-24 · The mill runs itself, and nights away go further
+### New
+- **The Grain Mill runs itself** (Automation › Farming). Switch it on, pick what it makes or let it make whichever you have fewest of, and set how many of each crop to keep.
+  Nova keeps it filled and collected until you switch it off, also while you're away. Short of crops, it waits for more.
+- **Your way to make gold counts for plans too** (Automation › Gold, or Compendium › Best Ways). Pick a way with Use, and plans make the gold they need with it, as gold runs and
+  Autopilot's Make Gold do. A way that needs training first joins in once you can run it, and one that runs out stays for gold runs.
+  - Change your pick and a running plan is made again with it. If you had already picked a way, your plans use it from this version on. Let Nova Choose goes back to the fastest.
+- **Slayer training goes on while you're away.** A plan used to wait for you at every new Slayer task. It now goes from task to task as long as Nova knows a safe fight for the one it gets,
+  and the plan page says how many of the master's enemies have one. A task without a safe fight is rerolled, as with the game open, while your Slayer Coins last
+  (Plan settings › Slayer Coins › Keep My Coins turns that off).
+- **Pause for combat simulations** (Combat, next to Re-simulate). Stops testing fights and gear in the background when you want your whole PC. The results so far stay in use, and
+  Resume goes on where it stopped. It also ends when you ask for a test or restart the game.
+- **Thank you, Laxx and Kat!** Nova's first two Hypernova supporters, now at the top of the Supporters page (the star at the top right). Each has a moving banner with a hypernova of their own:
+  a star gathers, bursts, lights up the name and leaves a black hole.
+
+### Improved
+- **Plans stand still far less often while you're away.** In 1,300 simulated plans to levels 40, 60 and 80, the only thing left that stopped one was a Slayer task without a safe fight.
+  - A step short of food, seeds, bars or materials makes enough for all it has left, the fastest way, and goes on where it stopped. It used to take the first way that worked and could count from zero again.
+  - A crop, some compost or a step that can't start no longer holds up the others, or the plots they need.
+  - Out of food, Nova cooks any of the plan's foods it has the ingredients for. It eats what the plan doesn't need first: before, it could eat the Beef a later potion was waiting for.
+  - Building several pastures, feeding several kinds of animal and buying many things at once gather or earn the rest when they come up short.
+  - A plan that has reached its goal finishes, instead of gathering seeds for a crop nobody needs any more.
+- **Plans run out of things less often.** Nova makes a little more of what is quick to make (food, bars, logs, seeds) to cover bad luck, and doesn't overdo it for what takes long.
+  In simulated runs, 91 of 100 finish without a top-up or re-plan (88 before), and plans take no longer for it.
+- **Bonuses against Slayer tasks count for Slayer.** Beastslayer gear, the Mastery Guild's rank 3 bonus and about 90 other items only work against your Slayer task. Slayer plans, the Slayer tab
+  and Find Best for Slayer now use your speed on the task, so that gear is picked when it's the fastest and plan times include it.
+- **Simplified Chinese covers about nine lines in ten again**, thanks to GodofTheFallen (#48), who also listed the lines that couldn't be translated at all. About 600 of them now can:
+  notifications, gear tests, bonus and stat names, skill facts in the Guide, step details and the Activity Log. Traditional Chinese has just over half. Lines without a translation show in English.
+- **Big plans take less work and memory.** The search does the same job in fewer steps and with about 40% less memory allocated.
+- **Find Best and Upgrades** no longer try potions of another combat style: a Melee Potion does nothing in a Ranged fight. Potions and lights have groups of their own on the Upgrades page.
+
+### Fixed
+- **Dark areas.** Find Best and plans now start from your best light and look for gear that fights with it, so Ranged and Magic find fights in the Murkwoods, and lanterns, rings
+  and helmets are tried together. When nothing works, it says how much of your attacks land and how much light you have.
+  - Light that is never used up comes first: with a Will o' Wisp Lantern on, Nova leaves the lit lanterns alone unless it's still too dark. Plans can also go and get one (1 in 42 kills).
+  - A lit lantern is counted as used up in the simulation, topped up from the bank while you fight, and the fight stops when you run out.
+- **Plans no longer lose their fights** after your gear changes a few times in a row (Autopilot putting on new pieces, say). Testing gear upgrades could push the results of the fights
+  themselves out of memory, and combat plans then saw almost nothing safe to fight until your gear or levels changed again.
+- **Grain Mill:** when a plan uses the mill, it gives it back as you had it: your recipe, your grain, and running if it was. Before, the mill stayed off after the plan's step.
+- **Crops in a plan take a whole growth.** Plots planted together ripen together, so 3 harvests from 5 plots were planned too short (3h 18m where the crop needs 5h 31m). Plans with many crops
+  show longer times than before for the same work: the old ones couldn't be met. Nova also stops buying plots once there is one for every harvest it needs.
+- **Plans with crops no longer run short of the harvest or seeds they count on.** A crop planted to train Farming stopped at its level even when a later step needed the rest of its harvest,
+  and gathering seeds could stop too early, because it counted seeds that a crop still growing had yet to plant.
+- **Best Ways to Make Gold on newer accounts:** fishing spots with a priority fish were rated far too high or far too low while you didn't have the Skilled Angler rank yet (Glowing Rift could read
+  3.4M gold an hour, Deep Blue 19k). They now show what they make once you can fish them, and the training before it is counted once.
+- **Progression Route:** pieces stand at the level they need again. Rows with many pieces were spread evenly and ran up to ten levels ahead of the numbers on top, so gear could look wearable
+  before it was. Jewellery rows by another skill now have level numbers of their own.
+- **Ceedyr's Hat, Cape, Gloves and Knife can be planned** before Ceedyr Major 4 is unlocked. They only come from Astral Offerings gifts, and Nova said there was no usable source.
+
 ## 0.3.4 · 2026-12-23 · Your own notes, and shorter plans
 ### New
 - **Notes: a notepad, checklist and task manager of your own.** Press **Ctrl+N** or the pencil in Nova's top bar, over the game or in Nova.

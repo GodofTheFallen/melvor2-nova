@@ -57,7 +57,7 @@ same `Nova` folder.
   worth getting first (tools, gear, shop purchases, Astrology nodes, potions).
 - Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
 - **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
-- **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed; each plan says in green or red whether it can.
+- **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed, Slayer tasks with a safe fight included; each plan says in green or red whether it can.
 - **Start Plan** (Nova): Nova does each step in the game and tops up what it needs. Start something yourself and it pauses.
 - **Track Plan** (both editions): you play, and the sidebar shows the step you're on, its progress and the time left. It moves on as the
   game shows each step done, even when you do them out of order. **Mark Done** covers the few the game can't show, like a sale.
@@ -82,12 +82,12 @@ same `Nova` folder.
 ### Automation (Nova only)
 Optional helpers, each with its own settings, off until you turn them on:
 - **Farming**: keeps your plots growing your own crops (per plot type or per plot) or by the focus you pick, composts and waters, and buys plots that pay
-  for themselves. It never uproots bonus crops or crops it didn't plant.
+  for themselves. It never uproots bonus crops or crops it didn't plant. The **Grain Mill** can run itself too, down to the crops you want to keep.
 - **Ranching**: keeps your enclosures stocked by your focus, repaired and petted.
 - **Bank**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
 - **Auto-Sell**: sells the game's junk items as they arrive, never anything on your keep list.
 - **Gold making**: the best ways to make gold over a long run (Net GP/H once running, every skill, all loot), and a run that
-  makes the amount you ask for.
+  makes the amount you ask for. Pick your own way and plans use it too.
 - **Prayer Points**: gathers a stockpile of Prayer Points the best way you can.
 - **Autopilot**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
 - **Pause All** stops every helper and the plan at once, and stays paused after a restart.
@@ -186,8 +186,8 @@ the background after loading. It's improving release by release.
   start, [open an issue](https://github.com/Xmitty/melvor2-nova/issues) with that file.
 
 ## Known issues (beta)
-- **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can turn them down or off on
-  the Combat page (plans then won't fight).
+- **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can pause them, or turn them down
+  or off, on the Combat page (plans won't fight while they're off).
 - **Long plans** (weeks of game time, many upgrades) can take a while to plan.
 - Chance-based goals (pets, rare drops) are planned on the odds; luck can make them much faster or slower.
 - Mastery Guild ranks that need Slayer-task or chance tasks say how many points short a plan falls.
@@ -219,7 +219,7 @@ page says in green or red whether a plan runs offline. Nova Planner does nothing
 ## Translations
 Nova's own words can be translated by players ([issue #28](https://github.com/Xmitty/melvor2-nova/issues/28)). Item, skill and place
 names already come from the game in its language.
-- **Included:** Simplified Chinese (简体中文) by LIN24420 and Traditional Chinese (繁體中文) by kaoru0429, from Nova 0.3.1.
+- **Included:** Simplified Chinese (简体中文) by LIN24420 and GodofTheFallen, and Traditional Chinese (繁體中文) by kaoru0429, from Nova 0.3.1.
 - **Translate:** copy [lang/en.json](lang/en.json) (every line Nova shows) to your language's code, such as `zh-CN.json` or `de.json`,
   and translate the right side of each line. [lang/README.md](lang/README.md) explains how, and how to try it in your game.
 - **Send it in:** open an issue with the file attached, or a pull request.
