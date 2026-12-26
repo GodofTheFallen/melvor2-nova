@@ -3,6 +3,94 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.4.0 · 2026-12-25 · A set for every monster, saves to go back to, and goals you type
+### New
+- **Gear per monster in dungeons.** Some dungeons go faster when you don't fight every monster in the same gear. Plans now find that out and change gear, stance, spell and prayers in the gaps between
+  monsters, only where it's faster and just as safe, and put your own gear back on at the end. On our test character Blackstone Gauntlet went from 20.6 to 24.9 runs an hour. Find Best shows it as its own
+  card, with what's worn against each monster. Prefer one loadout? Plan settings › Dungeon Gear. (Nova
+  only: Nova Planner never changes your gear.)
+- **Saves**, a new page. Nova keeps saves of your character: by hand, before a plan runs, before a long catch-up, on a timer, at milestones and before a game update. Pick one to see what's in it and what changed since,
+  compare two of them skill by skill, or see your account over time on a chart. Restoring adds it as a new character, so nothing you have is overwritten. You choose how many to keep, a star keeps one forever, and each is
+  100 to 200 KB. The game's own backups are there as well, with how many loads each has left.
+- **Type your goals** (Plan › Add a Goal): "70 fishing, 500 yew logs, 3 murkwood lair". What Nova reads shows as you type, and Enter adds them all. Half a name or a typo is fine.
+- **Future You** (Plan): drag along a plan's timeline to see your levels, your bank and what you'll be doing by then.
+- **Stealth Mode** (Settings › Visuals): hides everything Nova adds to the game's screen, and the Mods tab, for clean screenshots. Your keys still open Nova, plans carry on, and it's off again when you relaunch.
+- **The Run** (Combat): pick a dungeon and see every monster on the way, with the time you spend on it, its hardest hit and how low it leaves you. Dungeons now count runs an hour, not kills.
+- **Your loadouts are kept** (Plan settings › Combat Loadout). Choose what happens when a plan with fights ends: the plan's gear stays on, or your loadout gets back the gear, spell and
+  prayers it had before.
+- **Ten new pages in the Guide:** Crafting Modes, Elements, Heists, Distractions, Animal Variants, Enclosure Upgrades, Journal Levels, Techniques, Burning Events and Overgrowth. What each one gives,
+  what it needs, and your own numbers where there are any. Did you know an Agility technique helps on every obstacle it's good enough for, not only its own kind?
+- **Catch ranks explained** (Guide › Hunting): what makes a catch a B, an S+ or a P, how often each comes at your animal's journal level, and what a better rank gives you: more loot and more Hunting XP.
+  Journal Levels lists your own animals with your best catch of each and the chance to beat it.
+- **Agility Marks explained** (Guide › Agility): when the game rolls for them, how you can lose a win and what stops that, what Jumping adds, and what every course gives, with your own marks an hour.
+  Hover an obstacle on a course's page for the sum behind its pass chance and the bonuses you get there.
+- **Seeds say what growing them is like** (Items): the chance of pests and disease in one growth, and what a compost or a trap gives.
+
+### Improved
+- **Far fewer fight simulations.** Nova now tests fights when something really changed. Opening the game goes on from where it was, instead of testing everything again. A level or two, a swapped loadout, a plan putting its
+  gear on, or a Bronze Dagger from a monster no longer start a new round either. What's left is mostly fights it hasn't seen. On our test character, opening the game during a plan's fight went from over a minute of
+  simulation to none, and the check after several levels takes about a third of the work.
+  - Each character keeps its own results. Before, playing a second character pushed the first one's out, and switching back started from nothing.
+  - Running plans re-plan once per round of tests, when all results are in. Before, they could re-plan after each part and then miss the last and best results for ten minutes.
+  - Each simulated fight is up to twice as fast on accounts with many open guild tasks, and pauses the game less.
+- **Better gear for dungeons.** Find Best and plans now pick gear for the whole run. Before, they picked what was best against the hardest monster, also where most of the time goes on the others.
+  On our test character that's 3 to 6% more runs in most dungeons, and 23% more in Blackstone Gauntlet.
+- **Plans get you ready for hard fights.** When no gear you own makes a dungeon or an enemy safe, Nova now tries what would: Auto Eat 2 and 3 (also when you still have to earn them), Astrology nodes, better food, and
+  more Hitpoints and Defence. On our test character Blackstone Gauntlet and Abyssal Vault went from "can't plan" to a plan of 9 and 17 hours.
+  - What opens a dungeon is planned. A dungeon that opens after kills gets those kills first, in your best gear, and so does a Shop item behind dungeon clears (the Slayer Permits).
+  - More fights with prayers. A fight that only prayers make safe now counts for plans too.
+  - Slayer plans get unstuck. With a task you can't fight and too few coins to change it, the plan earns the coins with an easier master's tasks.
+  - Shop items that a quest unlocks (six of them) can be planned: Nova does the quest first. They used to read as locked, also after the quest was done.
+  - Plans say more when they can't go on. An item only a quest gives names the quest step, and an obstacle that hits too hard names the Auto Eat upgrades that make it safe. A fight that's only safe with Nova
+    eating by hand says how long that would keep the game open, and how many kills fit in one plan.
+- **Ranged plans use arrows you can make.** Plans took the strongest ammo there is, even when making it meant weeks of training first. They now also weigh the best ammo you can make today, which is often nearly as
+  good. On our test character, Ranged 85 to 90 went from about 9 days to 5.
+- **Magic plans use runes you can get.** When the strongest spell needs runes you don't have and can't make yet, plans now also weigh the best spell you can keep casting. On our test character a Magic dungeon plan went from
+  5 days to under 3 hours.
+- **Plans look at more fights in your best gear.** Before searching gear for a fight in full, Nova now tries it in the best gear it has already found, not only in what you wear. On our test character Magic 85 to 90 went
+  from 6d 10h to 5d 23h.
+- **Safety looks further ahead.** A fight that came within 5% of its food running short used to count as risky, however long it had held. It now has to hold for longer the closer it came, up to a full day, and is then
+  safe. A fight that drops below 2.5% stays risky. More fights and gear become usable, and Find Best gives the same answer each time you ask.
+- **Find Best always has an answer.** When nothing you own makes a fight safe, it shows the loadout that comes closest and how long it holds, with what would help above the list.
+- **A dungeon's page in the Compendium shows the run**: runs, XP, gold and food an hour, and for each monster its time, its largest hit and how low it leaves you. It used to list each monster's fight outside the dungeon.
+  - Dungeons look like what they are. They show their last monster's picture everywhere, food and time read per run, and a plan or a fight says Dungeon.
+- **Progression Route shows whole sets.** When one piece of a set with a bonus is on the route, the other pieces are shown with it.
+- **Astrology bonuses name their constellation** ("Deedree: Major 1", it was "Major 1"), and the same bonus from several nodes is one row.
+- **Astral Offerings** are counted at every step of a recipe, as the game rolls them: a five-step recipe has five chances (Compendium › Collectables, plans and the Guide).
+- **Journal levels have names in the Guide**, next to their numbers.
+- **Simplified Chinese** has all of 0.3.5's lines, thanks to GodofTheFallen (#50). What's new in 0.4 shows in English until it's translated.
+
+### Fixed
+- **Gear you wear, or keep in another loadout, counts for a plan** (#49). A plan that needed the ring on your finger as an ingredient or in another loadout made a new one each time. It now takes it off, uses it, and
+  gives back what it borrowed.
+- **Plans keep to a style you turned off or picked.** With Melee off in your account rules, or Fight With on one style, the gear search for a goal's fight could still come back with another style, and the plan then had no
+  fight to use. It now searches only the styles you allow.
+- **Kill goals are planned on the enemy you picked.** "Kill 200 Savage Dire Wolves" could be planned as 200 kills of a Slayer master's mixed tasks, most of them other enemies: the time shown was too
+  short and the fights didn't finish the goal. The same went for things that unlock after a number of kills.
+- **Plans no longer drop good gear over a potion.** When the best setup for a fight came with a potion that was too costly for the plan, the plan left out the whole setup. It now weighs the same gear and prayers
+  without the potion too. On our test character, 200 Savage Dire Wolves went from 1h 4m to 49m.
+- **Agility Marks an hour were twice what you get.** The game rolls for marks once each time you finish a course. Nova counted that roll twice, and didn't count that failing an obstacle loses what you won. Plans that need
+  marks now allow the right time, and the tooltips say how it works.
+- **Every number on Skills › Actions shows its sum on hover**: the time an action takes, XP, chances and every item an hour, line by line, with
+  the bonuses in it and what gives them. Herblore, farm plots and Ranching had no sum before, and some lines used words from inside Nova.
+- **Each Agility path is listed once** (Skills › Actions). Courses with two paths also had a third row, a copy of the path you had picked. Climb 1 and the others with one path now say its name too.
+- **Hunting counts how big your catches are.** The game multiplies a catch's XP and loot by its size, which grows with the animal's journal level, and Nova left that out. XP now shows up to 15% higher for animals
+  at a high journal level and 9% lower for new ones, and loot of two or three at a time is no longer shown up to a third too high for a new animal. Plans use the same numbers.
+- **Fight With holds for dungeons and drops too.** With Fight With on Magic, a dungeon goal could still be run in melee. Where the style you picked can do a fight safely, plans now use it for its runs, kills and loot. Other
+  styles are left for skills only they train, and for a few quick kills.
+- **Upgrade tests use only what fits.** A tested prayer takes another prayer's place when your slots are full, and a tested weapon casts only spells it can cast. Some upgrades looked better than they were.
+- **Worn arrows no longer run out in a simulated fight**, which could make a Ranged fight look worse than it is.
+- **Fights are simulated without the prayers you have on.** With Piety on in the game, the first simulated fights could read a little too safe, and a burn or poison on you could carry into one.
+- **Home fits its window.** While You Were Away could push the page past the right edge.
+- **A plan's fight keeps the combat toolbelt items it was planned with.** Named slots got lost on the way, so the fight ran without them.
+- **A second ring goes into the second ring slot.** Nova put it over the first.
+- **Best Loadouts could show another fight's cards** after you picked a different enemy on Fights. It now asks you to search again.
+- **A combat plan looked at after a few others could plan in the gear you wear** and miss better gear in your bank. On our test character a Magic 85 to 90 plan went from 10d 14h to 9d 3h.
+- **A running Account Progress plan could keep picks that took longer than you allow.** When its estimate grew past your limit, it stayed as it was. It now switches to a plan that fits.
+- **Dungeons get faster as you level** in plan times. Plans took a dungeon to go no faster at any level.
+- **Hunting plans no longer get stuck near Hunting 90.** At some levels Nova took trapped animals, and everything they drop, as impossible to get. That could stop a Ranged or Hunting plan altogether.
+- **Switching combat styles often no longer slows the game down.** The game keeps something behind at every change of stance, and after a few hundred each change took longer. Nova clears it at quiet moments.
+
 ## 0.3.5 · 2026-12-24 · The mill runs itself, and nights away go further
 ### New
 - **The Grain Mill runs itself** (Automation › Farming). Switch it on, pick what it makes or let it make whichever you have fewest of, and set how many of each crop to keep.

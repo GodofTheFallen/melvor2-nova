@@ -33,7 +33,8 @@ same `Nova` folder.
 - It **reads** everything from your running game: items, rates, drop tables, requirements, your bank and levels. No wiki, no website,
   no game data from online (the only requests are a check for a newer Nova, which Settings turns off, and phone notifications
   through ntfy if you turn them on). That's also why it keeps working when the game updates, and tells you when an update breaks something.
-- It **never writes your save file**, and it doesn't patch or change any game file.
+- It **never writes your save file**, and it doesn't patch or change any game file. The Saves page keeps copies in Nova's own folder, and restoring one goes
+  through the game's own import, as a new character.
 - When the full edition acts, it uses **the game's own actions**, the same buttons a player would press: start an action, buy, sell,
   equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
 - Fights are tested on a **separate copy** of your character first, never on the real one.
@@ -44,18 +45,22 @@ same `Nova` folder.
   (Light: one thread; Standard: one per 4 cores, at most 3; Full: one per 2 cores, at most 6), and planning has **Quick / Balanced / Thorough**, with a time limit on the
   longest plans.
 - **Memory:** everything Nova keeps in memory has a size limit, so a long session doesn't keep adding to it.
-- **Disk:** about 30 MB in `mods\Nova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
-  file it writes has a limit: the newest 50 plans, 10 update reports, 20 share pictures. Plans you save are yours and never deleted.
+- **Disk:** about 35 MB in `mods\Nova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results), and up to 20 MB for each further
+  character. Every
+  file it writes has a limit: the newest 50 plans, 10 update reports, 20 share pictures, and as many saves per character as you choose
+  (20, 100 to 200 KB each). Plans you save are yours and never deleted.
 - **Log:** events and failures only, and a repeated line at most every 10 minutes.
 - **Offline progress:** Nova's turns while the game catches up are a quick check once a game second (Nova Planner: none at all).
 
 ## Features
 
 ### Planner: Start it, Track it, or just read it
-- Any mix of goals: items, skill levels, quests, shop purchases, Mastery Guild ranks, enemy kills, "run this action 20 times".
+- Any mix of goals: items, skill levels, quests, shop purchases, Mastery Guild ranks, enemy kills, dungeon runs, "run this action 20 times". Or
+  **type them**: "70 fishing, 500 yew logs".
 - Works backwards through every input and unlock, picks the fastest source for each item at **your** rates, and weighs the upgrades
   worth getting first (tools, gear, shop purchases, Astrology nodes, potions).
 - Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
+- **Future You**: drag along a plan's timeline to see your levels, your bank and what you'll be doing by then.
 - **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
 - **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed, Slayer tasks with a safe fight included; each plan says in green or red whether it can.
 - **Start Plan** (Nova): Nova does each step in the game and tops up what it needs. Start something yourself and it pauses.
@@ -131,13 +136,17 @@ and runes) and wear each where that style trains fastest. **Fights** tries any p
 fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
 spells, armour and jewellery. **Slayer** shows your task, every enemy your master can give with its XP and coins an hour, whether a reroll is worth
 it, and which enemy to block. Food, prayers, toolbelt and auto-eat are slots under your gear, each option simulated on the fight,
-and **What Makes It Safe** lists the single changes that would make an unsafe fight safe. Still **the roughest part of Nova**: estimates can be off, and simulations take a few minutes in
-the background after loading. It's improving release by release.
+and **What Makes It Safe** lists the single changes that would make an unsafe fight safe. **Dungeons** are simulated as whole runs, monster by monster, and plans can
+change gear between monsters where that's faster and just as safe. Still **the roughest part of Nova**: estimates can be off, and a new character's fights take a
+few minutes in the background. After that Nova only tests what's new. It's improving release by release.
 
 ![Combat](images/13-combat-fights.png)
 
 ### And also
 - **No Spoilers**: hides what you haven't come across yet on every page, search included, with Show It Anyway for one at a time.
+- **Saves**: Nova keeps saves of your character (by hand, before a plan, before a long catch-up, on a timer, at milestones). See what changed since, compare two,
+  or restore one as a new character.
+- **Stealth Mode** (Settings › Visuals): hides everything Nova adds to the game's screen, for clean screenshots.
 - **Home**: your session at a glance, where your time went (the game's own statistics), and a picture of your progress to share.
 - **Shop, Quests, Pets, Guide**: every purchase and what its bonus does for you, quests planned in full, and the game's rules read
   from the game.
@@ -186,7 +195,7 @@ the background after loading. It's improving release by release.
   start, [open an issue](https://github.com/Xmitty/melvor2-nova/issues) with that file.
 
 ## Known issues (beta)
-- **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can pause them, or turn them down
+- **Combat** estimates can be off, and fight simulations use some CPU for a few minutes on a new character or after big changes. You can pause them, or turn them down
   or off, on the Combat page (plans won't fight while they're off).
 - **Long plans** (weeks of game time, many upgrades) can take a while to plan.
 - Chance-based goals (pets, rare drops) are planned on the odds; luck can make them much faster or slower.
