@@ -3,6 +3,55 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.4.1 · 2026-12-26 · Honest plan times, safer selling, and four pages rebuilt
+### Improved
+- **Pets is a wall of portraits.** Every pet at once, each in a ring that fills with the share of players who have it at your XP, the one you're closest to first. Pick one for its odds at any level, how far even odds
+  are from where you are, and the best way to train for it right now. The top says how your luck compares.
+- **Quests shows the whole way.** Every task has its picture, what's left, how long it takes and what takes most of it. Read the story again with who said it, see everything a quest opens, and plan up to any step.
+- **The Shop puts what's worth buying first.** The purchases that save you the most time, less what they take to get, with Buy or Plan It on each. Categories show how much of them you've bought, and a purchase says how much time
+  it saves in each skill.
+- **Combat areas show who lives there.** Your numbers against every enemy, then what each one drops: your chance a kill and how much an hour. Click an enemy or a drop for its own page.
+- **Plans train an Agility technique first when it pays.** Jumping adds an extra Agility Mark to every obstacle it's good enough for, Evading speeds them up, and a course stops failing once you know its technique.
+  A plan now sees that coming: on our test save 3,000 Agility Marks went from 17 hours to under 15, and Agility 72 to 95 is 19 hours shorter.
+- **Every Mastery Guild task can be planned now.** Pets (Nova trains to where the pet is found on average, past level 99 if that's what it takes), herds of the same animal, star events, the last thieving targets and Agility courses,
+  and fights you have no safe gear for yet. A task you can't start yet says what's in the way: which purchase, dungeon or item.
+  Tasks you have no chance at yet, like instantly cutting trees or preserving ingredients, buy the shop upgrade that gives the first chance. Guide › Mastery Guild shows how much of each guild that is for your own character.
+- **Plans buy the next Auto Eat when it's what makes something safe.** Palace Citizens hit harder than your Auto Eat covers, so Nova left them out. Now it buys Auto Eat 2 first when a plan needs them.
+- **Less simulating for the same plans.** A plan's upgrade tests now wait for the plan and its gear searches, and only cover the fights it spends real time on. Plans for a few kills used to test upgrades for every combat skill,
+  and other styles' weapons on quest fights the plan never goes near.
+  In our test a kill goal on a fresh check went from 326 to 53 seconds of simulation, and eight goals in a row from 1,180 to 773.
+  Plans came out shorter too: six combat goals took 0.4.0 9 days 18 hours in total, and 8 days 17 hours now, even with the honest plan times (see Fixed).
+- **Bosses at the end of a dungeon are really tried.** "Kill 5 King Black Dragon" said no fight was safe without ever simulating one. Nova now tests runs of its dungeon, says where the boss lives,
+  and a goal that's still too hard only tests what could make that one fight safe: 25 seconds instead of over 2 minutes in our test.
+- **Prayer goals share the fights of your other combat goals.** Add a Prayer level beside Attack, Ranged, Magic or Slayer, and Nova also tests your best setups with a cheap prayer on, so one fight can train both.
+  When no attack stance in the game trains two of your goals together, like Attack and Defence, the plan says so and trains them one after the other.
+- **Combat plans weigh what prayers cost.** Every setup Nova finds is also offered with one prayer less, and without any, so a plan no longer trains days for Prayer Points it hardly needs.
+- **The Guide says when it may be out of date.** Its tables and numbers already came from your game. Now every page that explains a rule is also checked against the game's code, and if an update changed
+  that code, the page tells you until Nova catches up.
+
+### Fixed
+- **Plans with several upgrades promised times nobody could reach.** Nova multiplied bonuses that the game adds up: stealth and cooking success went past 100%, a better Cookstation, reel or anvil counted
+  the ones below it twice, and rocks broke too fast. Long plans can show more time than before, and that's the real time. We checked it against the game itself: with up to 12 upgrades on at once,
+  Nova's rates for 1,295 actions in 17 skills are at most 1.5% above the game's.
+  The plans are better for it too, since they no longer chase upgrades that don't pay. On our test save Smithing 99 said 10 days for a route that really takes almost 19. The new plan goes another way, in 16.
+- **Fights no longer go missing after a few level-ups.** If you gained a level, made a goal and gained another level, Nova could forget most of your safe fights until its next full check.
+  Plans called goals blocked that weren't. On our test character 349 safe fights had become 44.
+- **Gold plans leave your Meteorite Sightings Logs alone.** From around Astrology 72, a plan that needed gold could turn them into gear for the Sacrificial Anvil, then study Deedree for more and re-plan every ten minutes
+  because none came. A sighting brings hundreds of logs, but only about once in 15,000 studies, and Nova read that as a steady 64 an hour. Drops that come many at a time now count by how often they really drop,
+  in every skill and fight. If you pick such a method yourself, it still runs. Thanks to miyu for the report.
+- **Farming plans use your spare tree seeds, and buy only the plots that pay off.** A plan could skip trees because their seeds are a lucky find, even with seeds in your bank and other crops still growing,
+  and still buy tree plots as if trees were all you grew. Now spare seeds go in beside your other crops when that's faster, and a plot has to earn its price over the levels left to your goal.
+  Seeds a plan needs by the hundred are no longer priced as a gamble either. On our test save Farming 99 went from 136 to 121 days, and Herblore 99 from 49 to 46. Thanks to miyu for this one too.
+- **Plans keep your seeds, and any nest or chest that's worth more opened.** To pay for an upgrade, a plan could sell Eagle Nests closed. The empty nest sells for exactly as much, so the seeds
+  were thrown away for nothing. Now it opens them, sells the empty nests and keeps the seeds, and so for every container that holds more than its own price. Nova already did this when it chose how to make gold; now every plan does.
+  A gold method you pick yourself keeps them too now. Its rate still counts them, so you see what it's worth, and a small bank marks what stays.
+  Things the game has no use for yet stay too, like Black Grape Seeds and Drake Nests. Set Sell Above on an item on the Bank page if you do want plans to sell it. Thanks to miyu, who caught it before it happened.
+- **Best Ways shows small stacks that pay well.** Your Bank listed only the five stacks that make the most gold in all, so a few bars for the Sacrificial Anvil stayed hidden. The best an hour are listed now too, from ten minutes of work on.
+- **What you already wear is no longer a "detour".** With Rabbit Oven Mitts or a potion on, plans that count on them started with a detour to equip them, again at every re-plan, and an automatic re-plan could plan twice because of it. The plan still counts
+  what they save and how many it uses, and Upgrades on the Plan page says you wear them. When a step that uses them starts, spares from your bank go on too, also ones the plan made on the way. Thanks to miyu again.
+- **More of Nova in your language.** Dates and weekdays follow it, a technique's bonuses read right outside English, and a few labels that stayed in English don't any more. Thanks to GodofTheFallen for the list.
+- **Time Saved.** The column Saves on Time Savers and the upgrade review is called Time Saved now, so nobody mixes it up with the Saves page. Its rows line up again, and its names follow when you change the language.
+
 ## 0.4.0 · 2026-12-25 · A set for every monster, saves to go back to, and goals you type
 ### New
 - **Gear per monster in dungeons.** Some dungeons go faster when you don't fight every monster in the same gear. Plans now find that out and change gear, stance, spell and prayers in the gaps between
